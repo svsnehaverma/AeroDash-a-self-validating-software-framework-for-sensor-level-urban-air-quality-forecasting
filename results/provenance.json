@@ -1,0 +1,260 @@
+{
+  "status": "author-review staging; no rerun of scientific results",
+  "runs": [
+    {
+      "run_id": "quarter_forecast_f_0nnqht",
+      "source_archive": "quarter_forecast_f_0nnqht.zip",
+      "archive_bytes": 399111416,
+      "archive_sha256": "7125be02027ee71414d02d33346d1c77c133597d7dd041ab0d84934af701043a",
+      "entry_script": "forecasting/run_15min.py",
+      "recorded_entry_script_sha256": "810151b4154eabc855ca515b9dc0703233fd8ac5cc89dd5075f9b8494b1dadc5",
+      "script_match": true,
+      "files": [
+        {
+          "path": "results/quarter_forecast_f_0nnqht/run_metadata.json",
+          "source_sha256": "e54bdd0a7e53fefe81deedf575629e6d776eb9a7bb85e1fc32c8d5d9933cd387",
+          "included_sha256": "e54bdd0a7e53fefe81deedf575629e6d776eb9a7bb85e1fc32c8d5d9933cd387",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/SUCCESS.txt",
+          "source_sha256": "b640cd0900526a96930ff539b060752ad14794a29ca31d58d23c29f04eab7fd9",
+          "included_sha256": "b640cd0900526a96930ff539b060752ad14794a29ca31d58d23c29f04eab7fd9",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/archive_manifest.csv",
+          "source_sha256": "c74cdf0412ef93dadbb44a45b53078eb40d9b5ad6c32fa4454e8e90967ae4268",
+          "included_sha256": "c74cdf0412ef93dadbb44a45b53078eb40d9b5ad6c32fa4454e8e90967ae4268",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/weather_archive_inventory.csv",
+          "source_sha256": "34a77f39a9470ee3d8e62ea48efa4a5040af899e34d04d02a5f292720087668b",
+          "included_sha256": "34a77f39a9470ee3d8e62ea48efa4a5040af899e34d04d02a5f292720087668b",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/weather_download_manifest.csv",
+          "source_sha256": "4a86c26663a6c9fdf5360087f8ea1fc694657ffa06da475275e7ea6327d48d59",
+          "included_sha256": "4a86c26663a6c9fdf5360087f8ea1fc694657ffa06da475275e7ea6327d48d59",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/data_audit.csv",
+          "source_sha256": "9af8f60f233be3c7c42fdd1a8c7cfeb9e284656c58fa98c4ed063d0fc50443fd",
+          "included_sha256": "9af8f60f233be3c7c42fdd1a8c7cfeb9e284656c58fa98c4ed063d0fc50443fd",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/units.json",
+          "source_sha256": "feefd73ac0c2b28530bca8eb980e01afbd9ad133160a90404efe5e0c96552aa1",
+          "included_sha256": "feefd73ac0c2b28530bca8eb980e01afbd9ad133160a90404efe5e0c96552aa1",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/weather_feature_coverage.csv",
+          "source_sha256": "500625480057804413934495a78ef919177d8b662486e35d293fb6a23ad2cc81",
+          "included_sha256": "500625480057804413934495a78ef919177d8b662486e35d293fb6a23ad2cc81",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/neural_learning_curves.csv",
+          "source_sha256": "82ce59aa21362cf1a5e58e0907dcd6f185f2b8ec7656b7df2e36b7bc4d9a6ec5",
+          "included_sha256": "82ce59aa21362cf1a5e58e0907dcd6f185f2b8ec7656b7df2e36b7bc4d9a6ec5",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/neural_selected.csv",
+          "source_sha256": "2797142b898dc2228dbc4e09a3c8b401bbe586cb0fd192db2b25504d61d1b92c",
+          "included_sha256": "2797142b898dc2228dbc4e09a3c8b401bbe586cb0fd192db2b25504d61d1b92c",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/matched_summary.csv",
+          "source_sha256": "df5b723426ae113a5ac33faec187e8de21be8f2f717751782f5da68b7f8a1d95",
+          "included_sha256": "df5b723426ae113a5ac33faec187e8de21be8f2f717751782f5da68b7f8a1d95",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/paired_comparisons.csv",
+          "source_sha256": "541259fdf8124a94e17a3e3c3f111a2b0b7be3c937e05a2b4b6c1930f4bdc0b3",
+          "included_sha256": "541259fdf8124a94e17a3e3c3f111a2b0b7be3c937e05a2b4b6c1930f4bdc0b3",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/coverage.csv",
+          "source_sha256": "9a3083b804dbfff59f3d6ddcab8bcf3f1e0afafac96a3fe120dc799d0fc23c85",
+          "included_sha256": "9a3083b804dbfff59f3d6ddcab8bcf3f1e0afafac96a3fe120dc799d0fc23c85",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/neural_comparison.csv",
+          "source_sha256": "1d3bb961bf83020ca1748988faf4425642f4a11c9a20369152e5380ffa2811dd",
+          "included_sha256": "1d3bb961bf83020ca1748988faf4425642f4a11c9a20369152e5380ffa2811dd",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/quarter_forecast_f_0nnqht/quality_stratified.csv",
+          "source_sha256": "2014fa313b0a1d19efc34461e75cc2f0c1c4e5c07800b0722e39ab30e2a35632",
+          "included_sha256": "2014fa313b0a1d19efc34461e75cc2f0c1c4e5c07800b0722e39ab30e2a35632",
+          "local_path_redacted": false
+        }
+      ]
+    },
+    {
+      "run_id": "software_eval_6ks36e8j",
+      "source_archive": "software_eval_6ks36e8j.zip",
+      "archive_bytes": 11916977,
+      "archive_sha256": "0761db0426bede7e937ef16e9de773bc08dbc627b7dc2659a3272309a3b4273c",
+      "entry_script": "run_software_evaluation.py",
+      "recorded_entry_script_sha256": "f751abd0fdebbbb64f4ccf2d1ea64449a2bdf3d8bbd1f4a7a1df48bdb923d0d3",
+      "script_match": true,
+      "files": [
+        {
+          "path": "results/software_eval_6ks36e8j/metadata.json",
+          "source_sha256": "7c46f83201f56cff31074e03bd28841b62edd6088029345a7025b7bf0f84f66a",
+          "included_sha256": "53ae488ab944a63cbb4d0089b6ccc7803136cc5c182f5ace63f21776c26a42ff",
+          "local_path_redacted": true
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/SUCCESS.txt",
+          "source_sha256": "68d266e451eef8fbff5b9f75853923dda96394f55a0ac101505044a65dd00938",
+          "included_sha256": "68d266e451eef8fbff5b9f75853923dda96394f55a0ac101505044a65dd00938",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/replay_resources.csv",
+          "source_sha256": "9b4339efb60f99175ac280d91cde1a0fff5574d4f6b9214124b493cfcead6ca9",
+          "included_sha256": "9b4339efb60f99175ac280d91cde1a0fff5574d4f6b9214124b493cfcead6ca9",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/policy_summary.csv",
+          "source_sha256": "0030ff16ca87448e2988db7ba9050a420cc2bfa7c69774a7844c36dc8aa428be",
+          "included_sha256": "0030ff16ca87448e2988db7ba9050a420cc2bfa7c69774a7844c36dc8aa428be",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/risk_coverage.csv",
+          "source_sha256": "738466c7b3ccb237ff2331cdd65968b4711c67ab730fed0974d0ed355589b257",
+          "included_sha256": "738466c7b3ccb237ff2331cdd65968b4711c67ab730fed0974d0ed355589b257",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/baseline_reproduction.csv",
+          "source_sha256": "4aa84dd2d017c40a8195e9b79c43968352d813016c63fb4b9283e140ed5d23d8",
+          "included_sha256": "4aa84dd2d017c40a8195e9b79c43968352d813016c63fb4b9283e140ed5d23d8",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/policy_paired_comparisons.csv",
+          "source_sha256": "91edd4274665781af106357fbb13265fdb54b5d9fd76ee8e661d280a2c18f58b",
+          "included_sha256": "91edd4274665781af106357fbb13265fdb54b5d9fd76ee8e661d280a2c18f58b",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/forecast_model_comparison.csv",
+          "source_sha256": "2e664cf5ff4f3781a194cf83eec867b30b0cb1efb85eb35ce943e93e100f9fac",
+          "included_sha256": "2e664cf5ff4f3781a194cf83eec867b30b0cb1efb85eb35ce943e93e100f9fac",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/original_paired_comparisons.csv",
+          "source_sha256": "a7f29a67ef312355f32444601982c65fcbfc67ac3193eb9892e7eb30b6374dcb",
+          "included_sha256": "a7f29a67ef312355f32444601982c65fcbfc67ac3193eb9892e7eb30b6374dcb",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/ablation_comparison.csv",
+          "source_sha256": "d760a7b350e4e7db2d60283fb6c5953ada33c295f300fc8738ece85846aecc33",
+          "included_sha256": "d760a7b350e4e7db2d60283fb6c5953ada33c295f300fc8738ece85846aecc33",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/interval_summary.csv",
+          "source_sha256": "6301fc18c6643df320ab35a2cd7f4aa043fe463ff68dd64f256e2350517b289d",
+          "included_sha256": "6301fc18c6643df320ab35a2cd7f4aa043fe463ff68dd64f256e2350517b289d",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/software_eval_6ks36e8j/scalability_component.csv",
+          "source_sha256": "84fd0819fe6a16dcc1eaa30cef57601465162b7c6e3df4765b407cb03a504816",
+          "included_sha256": "84fd0819fe6a16dcc1eaa30cef57601465162b7c6e3df4765b407cb03a504816",
+          "local_path_redacted": false
+        }
+      ]
+    },
+    {
+      "run_id": "research_final_gbzjbhs8",
+      "source_archive": "research_final_gbzjbhs8.zip",
+      "archive_bytes": 10571535,
+      "archive_sha256": "3462b1aeccbb6870aed8e7e9d01dcd1ecad9b7e4b6895fe21cd2d914c5637dd8",
+      "entry_script": "run_final_validation.py",
+      "recorded_entry_script_sha256": "c57828af8ce81a16b41b9c926a66d907aac868773403b48822734ffcaac6cfae",
+      "script_match": true,
+      "files": [
+        {
+          "path": "results/research_final_gbzjbhs8/metadata.json",
+          "source_sha256": "dd35ab7beb084e0f5380eb8613e50af99a762811e8cf2f7fbf211e16cbdd543b",
+          "included_sha256": "322ab8f4792e02bd7d97f10d709a5f1aa7413fdd2bfdca75f7dd075431b80789",
+          "local_path_redacted": true
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/SUCCESS.txt",
+          "source_sha256": "8de9bfd721f0fa391e18f4216ef53d7620e03ea9c5953e78537aa066ec66c354",
+          "included_sha256": "8de9bfd721f0fa391e18f4216ef53d7620e03ea9c5953e78537aa066ec66c354",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/coverage_matched.csv",
+          "source_sha256": "86eb1e747ca7e2d04f4245776e13a49b58b698bd481a2f6192bee12cd0af99e6",
+          "included_sha256": "86eb1e747ca7e2d04f4245776e13a49b58b698bd481a2f6192bee12cd0af99e6",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/coverage_paired_comparisons.csv",
+          "source_sha256": "47093b556a4b922718a4eb3bbb145bfdff5c2f4e6a434b8e0f37902ffe5cc231",
+          "included_sha256": "47093b556a4b922718a4eb3bbb145bfdff5c2f4e6a434b8e0f37902ffe5cc231",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/adaptive_interval_summary.csv",
+          "source_sha256": "4dce96165fe6f520994c378d6b877af4883ab5a45971e4adfcaf02c1da4cfb31",
+          "included_sha256": "4dce96165fe6f520994c378d6b877af4883ab5a45971e4adfcaf02c1da4cfb31",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/retraining_summary.csv",
+          "source_sha256": "dc09e7d6dd21fec7d37de79546122bf1959dae5229b3f512d2d852443b6bcaf1",
+          "included_sha256": "dc09e7d6dd21fec7d37de79546122bf1959dae5229b3f512d2d852443b6bcaf1",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/baseline_reproduction.csv",
+          "source_sha256": "90c864fab419f77d8aeeaa684a1252d34339deb9a9f71de60964b0180da880f8",
+          "included_sha256": "90c864fab419f77d8aeeaa684a1252d34339deb9a9f71de60964b0180da880f8",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/latency_cycles.csv",
+          "source_sha256": "84a40bf25d5abd7fc9da6afdc5f38b1ced1b5c87510fc8f4f6e7b5a4f12b6645",
+          "included_sha256": "84a40bf25d5abd7fc9da6afdc5f38b1ced1b5c87510fc8f4f6e7b5a4f12b6645",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/latency_summary.csv",
+          "source_sha256": "029f9f0e04c4f0749320e80b4fcc03accb84c0cdce4117652530b993724213e9",
+          "included_sha256": "029f9f0e04c4f0749320e80b4fcc03accb84c0cdce4117652530b993724213e9",
+          "local_path_redacted": false
+        },
+        {
+          "path": "results/research_final_gbzjbhs8/repeated_fault_summary.csv",
+          "source_sha256": "fd2ef4f5a47ae7cd0a4865a8e5710aed39dd8f69837393c18363b390265e248c",
+          "included_sha256": "fd2ef4f5a47ae7cd0a4865a8e5710aed39dd8f69837393c18363b390265e248c",
+          "local_path_redacted": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+variable,month,path,status
+PM1,2025-01,data/archive/PM1/2025-01.zip,present
+PM1,2025-02,data/archive/PM1/2025-02.zip,present
+PM1,2025-03,data/archive/PM1/2025-03.zip,present
+PM1,2025-04,data/archive/PM1/2025-04.zip,present
+PM1,2025-05,data/archive/PM1/2025-05.zip,present
+PM1,2025-06,data/archive/PM1/2025-06.zip,present
+PM1,2025-07,data/archive/PM1/2025-07.zip,present
+PM1,2025-08,data/archive/PM1/2025-08.zip,present
+PM1,2025-09,data/archive/PM1/2025-09.zip,present
+PM1,2025-10,data/archive/PM1/2025-10.zip,present
+PM1,2025-11,data/archive/PM1/2025-11.zip,present
+PM1,2025-12,data/archive/PM1/2025-12.zip,present
+PM1,2026-01,data/archive/PM1/2026-01.zip,present
+PM1,2026-02,data/archive/PM1/2026-02.zip,present
+PM1,2026-03,data/archive/PM1/2026-03.zip,present
+PM1,2026-04,data/archive/PM1/2026-04.zip,present
+PM1,2026-05,data/archive/PM1/2026-05.zip,present
+PM1,2026-06,data/archive/PM1/2026-06.zip,present
+PM1,2026-07,data/archive/PM1/2026-07.zip,present
+PM1,2026-08,data/archive/PM1/2026-08.zip,present
+PM1,2026-09,data/archive/PM1/2026-09.zip,present
+PM1,2026-10,data/archive/PM1/2026-10.zip,present
+PM1,2026-11,data/archive/PM1/2026-11.zip,present
+PM2.5,2025-01,data/archive/PM2.5/2025-01.zip,present
+PM2.5,2025-02,data/archive/PM2.5/2025-02.zip,present
+PM2.5,2025-03,data/archive/PM2.5/2025-03.zip,present
+PM2.5,2025-04,data/archive/PM2.5/2025-04.zip,present
+PM2.5,2025-05,data/archive/PM2.5/2025-05.zip,present
+PM2.5,2025-06,data/archive/PM2.5/2025-06.zip,present
+PM2.5,2025-07,data/archive/PM2.5/2025-07.zip,present
+PM2.5,2025-08,data/archive/PM2.5/2025-08.zip,present
+PM2.5,2025-09,data/archive/PM2.5/2025-09.zip,present
+PM2.5,2025-10,data/archive/PM2.5/2025-10.zip,present
+PM2.5,2025-11,data/archive/PM2.5/2025-11.zip,present
+PM2.5,2025-12,data/archive/PM2.5/2025-12.zip,present
+PM2.5,2026-01,data/archive/PM2.5/2026-01.zip,present
+PM2.5,2026-02,data/archive/PM2.5/2026-02.zip,present
+PM2.5,2026-03,data/archive/PM2.5/2026-03.zip,present
+PM2.5,2026-04,data/archive/PM2.5/2026-04.zip,present
+PM2.5,2026-05,data/archive/PM2.5/2026-05.zip,present
+PM2.5,2026-06,data/archive/PM2.5/2026-06.zip,present
+PM2.5,2026-07,data/archive/PM2.5/2026-07.zip,present
+PM2.5,2026-08,data/archive/PM2.5/2026-08.zip,present
+PM2.5,2026-09,data/archive/PM2.5/2026-09.zip,present
+PM2.5,2026-10,data/archive/PM2.5/2026-10.zip,present
+PM2.5,2026-11,data/archive/PM2.5/2026-11.zip,present
+PM10,2025-01,data/archive/PM10/2025-01.zip,present
+PM10,2025-02,data/archive/PM10/2025-02.zip,present
+PM10,2025-03,data/archive/PM10/2025-03.zip,present
+PM10,2025-04,data/archive/PM10/2025-04.zip,present
+PM10,2025-05,data/archive/PM10/2025-05.zip,present
+PM10,2025-06,data/archive/PM10/2025-06.zip,present
+PM10,2025-07,data/archive/PM10/2025-07.zip,present
+PM10,2025-08,data/archive/PM10/2025-08.zip,present
+PM10,2025-09,data/archive/PM10/2025-09.zip,present
+PM10,2025-10,data/archive/PM10/2025-10.zip,present
+PM10,2025-11,data/archive/PM10/2025-11.zip,present
+PM10,2025-12,data/archive/PM10/2025-12.zip,present
+PM10,2026-01,data/archive/PM10/2026-01.zip,present
+PM10,2026-02,data/archive/PM10/2026-02.zip,present
+PM10,2026-03,data/archive/PM10/2026-03.zip,present
+PM10,2026-04,data/archive/PM10/2026-04.zip,present
+PM10,2026-05,data/archive/PM10/2026-05.zip,present
+PM10,2026-06,data/archive/PM10/2026-06.zip,present
+PM10,2026-07,data/archive/PM10/2026-07.zip,present
+PM10,2026-08,data/archive/PM10/2026-08.zip,present
+PM10,2026-09,data/archive/PM10/2026-09.zip,present
+PM10,2026-10,data/archive/PM10/2026-10.zip,present
+PM10,2026-11,data/archive/PM10/2026-11.zip,present
+CO,2025-01,data/archive/CO/2025-01.zip,present
+CO,2025-02,data/archive/CO/2025-02.zip,present
+CO,2025-03,data/archive/CO/2025-03.zip,present
+CO,2025-04,data/archive/CO/2025-04.zip,present
+CO,2025-05,data/archive/CO/2025-05.zip,present
+CO,2025-06,data/archive/CO/2025-06.zip,present
+CO,2025-07,data/archive/CO/2025-07.zip,present
+CO,2025-08,data/archive/CO/2025-08.zip,present
+CO,2025-09,data/archive/CO/2025-09.zip,present
+CO,2025-10,data/archive/CO/2025-10.zip,present
+CO,2025-11,data/archive/CO/2025-11.zip,present
+CO,2025-12,data/archive/CO/2025-12.zip,present
+CO,2026-01,data/archive/CO/2026-01.zip,present
+CO,2026-02,data/archive/CO/2026-02.zip,present
+CO,2026-03,data/archive/CO/2026-03.zip,present
+CO,2026-04,data/archive/CO/2026-04.zip,present
+CO,2026-05,data/archive/CO/2026-05.zip,present
+CO,2026-06,data/archive/CO/2026-06.zip,present
+CO,2026-07,data/archive/CO/2026-07.zip,present
+CO,2026-08,data/archive/CO/2026-08.zip,present
+CO,2026-09,data/archive/CO/2026-09.zip,present
+CO,2026-10,data/archive/CO/2026-10.zip,present
+CO,2026-11,data/archive/CO/2026-11.zip,present
+PM 4,2025-01,data/archive/PM_4/2025-01.zip,present
+PM 4,2025-02,data/archive/PM_4/2025-02.zip,present
+PM 4,2025-03,data/archive/PM_4/2025-03.zip,present
+PM 4,2025-04,data/archive/PM_4/2025-04.zip,present
+PM 4,2025-05,data/archive/PM_4/2025-05.zip,present
+PM 4,2025-06,data/archive/PM_4/2025-06.zip,present
+PM 4,2025-07,data/archive/PM_4/2025-07.zip,present
+PM 4,2025-08,data/archive/PM_4/2025-08.zip,present
+PM 4,2025-09,data/archive/PM_4/2025-09.zip,present
+PM 4,2025-10,data/archive/PM_4/2025-10.zip,present
+PM 4,2025-11,data/archive/PM_4/2025-11.zip,present
+PM 4,2025-12,data/archive/PM_4/2025-12.zip,present
+PM 4,2026-01,data/archive/PM_4/2026-01.zip,present
+PM 4,2026-02,data/archive/PM_4/2026-02.zip,present
+PM 4,2026-03,data/archive/PM_4/2026-03.zip,present
+PM 4,2026-04,data/archive/PM_4/2026-04.zip,present
+PM 4,2026-05,data/archive/PM_4/2026-05.zip,present
+PM 4,2026-06,data/archive/PM_4/2026-06.zip,present
+PM 4,2026-07,data/archive/PM_4/2026-07.zip,present
+PM 4,2026-08,data/archive/PM_4/2026-08.zip,present
+PM 4,2026-09,data/archive/PM_4/2026-09.zip,present
+PM 4,2026-10,data/archive/PM_4/2026-10.zip,present
+PM 4,2026-11,data/archive/PM_4/2026-11.zip,present
+NO,2025-01,data/archive/NO/2025-01.zip,present
+NO,2025-02,data/archive/NO/2025-02.zip,present
+NO,2025-03,data/archive/NO/2025-03.zip,present
+NO,2025-04,data/archive/NO/2025-04.zip,present
+NO,2025-05,data/archive/NO/2025-05.zip,present
+NO,2025-06,data/archive/NO/2025-06.zip,present
+NO,2025-07,data/archive/NO/2025-07.zip,present
+NO,2025-08,data/archive/NO/2025-08.zip,present
+NO,2025-09,data/archive/NO/2025-09.zip,present
+NO,2025-10,data/archive/NO/2025-10.zip,present
+NO,2025-11,data/archive/NO/2025-11.zip,present
+NO,2025-12,data/archive/NO/2025-12.zip,present
+NO,2026-01,data/archive/NO/2026-01.zip,present
+NO,2026-02,data/archive/NO/2026-02.zip,present
+NO,2026-03,data/archive/NO/2026-03.zip,present
+NO,2026-04,data/archive/NO/2026-04.zip,present
+NO,2026-05,data/archive/NO/2026-05.zip,present
+NO,2026-06,data/archive/NO/2026-06.zip,present
+NO,2026-07,data/archive/NO/2026-07.zip,present
+NO,2026-08,data/archive/NO/2026-08.zip,present
+NO,2026-09,data/archive/NO/2026-09.zip,present
+NO,2026-10,data/archive/NO/2026-10.zip,present
+NO,2026-11,data/archive/NO/2026-11.zip,present
+NOx,2025-01,data/archive/NOx/2025-01.zip,present
+NOx,2025-02,data/archive/NOx/2025-02.zip,present
+NOx,2025-03,data/archive/NOx/2025-03.zip,present
+NOx,2025-04,data/archive/NOx/2025-04.zip,present
+NOx,2025-05,data/archive/NOx/2025-05.zip,present
+NOx,2025-06,data/archive/NOx/2025-06.zip,present
+NOx,2025-07,data/archive/NOx/2025-07.zip,present
+NOx,2025-08,data/archive/NOx/2025-08.zip,present
+NOx,2025-09,data/archive/NOx/2025-09.zip,present
+NOx,2025-10,data/archive/NOx/2025-10.zip,present
+NOx,2025-11,data/archive/NOx/2025-11.zip,present
+NOx,2025-12,data/archive/NOx/2025-12.zip,present
+NOx,2026-01,data/archive/NOx/2026-01.zip,present
+NOx,2026-02,data/archive/NOx/2026-02.zip,present
+NOx,2026-03,data/archive/NOx/2026-03.zip,present
+NOx,2026-04,data/archive/NOx/2026-04.zip,present
+NOx,2026-05,data/archive/NOx/2026-05.zip,present
+NOx,2026-06,data/archive/NOx/2026-06.zip,present
+NOx,2026-07,data/archive/NOx/2026-07.zip,present
+NOx,2026-08,data/archive/NOx/2026-08.zip,present
+NOx,2026-09,data/archive/NOx/2026-09.zip,present
+NOx,2026-10,data/archive/NOx/2026-10.zip,present
+NOx,2026-11,data/archive/NOx/2026-11.zip,present
+NO2,2025-01,data/archive/NO2/2025-01.zip,present
+NO2,2025-02,data/archive/NO2/2025-02.zip,present
+NO2,2025-03,data/archive/NO2/2025-03.zip,present
+NO2,2025-04,data/archive/NO2/2025-04.zip,present
+NO2,2025-05,data/archive/NO2/2025-05.zip,present
+NO2,2025-06,data/archive/NO2/2025-06.zip,present
+NO2,2025-07,data/archive/NO2/2025-07.zip,present
+NO2,2025-08,data/archive/NO2/2025-08.zip,present
+NO2,2025-09,data/archive/NO2/2025-09.zip,present
+NO2,2025-10,data/archive/NO2/2025-10.zip,present
+NO2,2025-11,data/archive/NO2/2025-11.zip,present
+NO2,2025-12,data/archive/NO2/2025-12.zip,present
+NO2,2026-01,data/archive/NO2/2026-01.zip,present
+NO2,2026-02,data/archive/NO2/2026-02.zip,present
+NO2,2026-03,data/archive/NO2/2026-03.zip,present
+NO2,2026-04,data/archive/NO2/2026-04.zip,present
+NO2,2026-05,data/archive/NO2/2026-05.zip,present
+NO2,2026-06,data/archive/NO2/2026-06.zip,present
+NO2,2026-07,data/archive/NO2/2026-07.zip,present
+NO2,2026-08,data/archive/NO2/2026-08.zip,present
+NO2,2026-09,data/archive/NO2/2026-09.zip,present
+NO2,2026-10,data/archive/NO2/2026-10.zip,present
+NO2,2026-11,data/archive/NO2/2026-11.zip,present
+O3,2025-01,data/archive/O3/2025-01.zip,present
+O3,2025-02,data/archive/O3/2025-02.zip,present
+O3,2025-03,data/archive/O3/2025-03.zip,present
+O3,2025-04,data/archive/O3/2025-04.zip,present
+O3,2025-05,data/archive/O3/2025-05.zip,present
+O3,2025-06,data/archive/O3/2025-06.zip,present
+O3,2025-07,data/archive/O3/2025-07.zip,present
+O3,2025-08,data/archive/O3/2025-08.zip,present
+O3,2025-09,data/archive/O3/2025-09.zip,present
+O3,2025-10,data/archive/O3/2025-10.zip,present
+O3,2025-11,data/archive/O3/2025-11.zip,present
+O3,2025-12,data/archive/O3/2025-12.zip,present
+O3,2026-01,data/archive/O3/2026-01.zip,present
+O3,2026-02,data/archive/O3/2026-02.zip,present
+O3,2026-03,data/archive/O3/2026-03.zip,present
+O3,2026-04,data/archive/O3/2026-04.zip,present
+O3,2026-05,data/archive/O3/2026-05.zip,present
+O3,2026-06,data/archive/O3/2026-06.zip,present
+O3,2026-07,data/archive/O3/2026-07.zip,present
+O3,2026-08,data/archive/O3/2026-08.zip,present
+O3,2026-09,data/archive/O3/2026-09.zip,present
+O3,2026-10,data/archive/O3/2026-10.zip,present
+O3,2026-11,data/archive/O3/2026-11.zip,present

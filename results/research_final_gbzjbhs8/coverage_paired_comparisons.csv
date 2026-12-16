@@ -1,0 +1,433 @@
+variable,lead_minutes,target_coverage,method,reference,n_sensors,delta_sensor_mean_MAE,CI95_low,CI95_high,scope
+CO,60,0.25,MAPE,WAPE,9,-0.20780933732697418,-1.484874197137455,0.9316881352546917,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.25,adaptive_fallback,WAPE,9,-0.10298460929258013,-2.217288753819123,1.845091750814087,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.25,adaptive_gate,WAPE,9,-0.45671616239414436,-2.3981089897948067,1.1390179637547622,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.25,uncertainty_gate,WAPE,9,5.715867922143015,-1.7891086433686056,13.521795776003211,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.5,MAPE,WAPE,9,0.7700694862674567,-0.8503357768081735,2.70663424255749,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.5,adaptive_fallback,WAPE,9,-0.986982755643893,-2.2780536733009678,0.46752632250041487,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.5,adaptive_gate,WAPE,9,-1.0280504824243413,-2.2409745746737277,0.4257459012102283,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.5,uncertainty_gate,WAPE,9,2.146422078033014,-1.1933853334429476,6.250936554969066,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.75,MAPE,WAPE,9,1.4936824572665008,0.1337145601628832,3.007655800140411,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.75,adaptive_fallback,WAPE,9,-1.3983391913045504,-2.4613830464459694,-0.30782567257742993,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.75,adaptive_gate,WAPE,9,-1.2044420957486461,-1.903082359329076,-0.5126322820632163,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.75,uncertainty_gate,WAPE,9,-1.1194834768778854,-1.7893646215482746,-0.49684763358153805,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.9,MAPE,WAPE,9,0.5649377898816487,0.1384269812617637,0.9909008149618084,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.9,adaptive_fallback,WAPE,9,-0.8876787186832343,-1.3449314810213884,-0.49594065994777126,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.9,adaptive_gate,WAPE,9,-0.6190290772197033,-0.9560148890347346,-0.27014820860640865,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,60,0.9,uncertainty_gate,WAPE,9,-0.6190290772197033,-0.9738802857473655,-0.27209895177979193,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.25,MAPE,WAPE,9,0.5703992602469619,-1.3951729382078721,2.310504406045289,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.25,adaptive_fallback,WAPE,9,-0.06429691120233016,-2.750815833970285,2.904044239447145,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.25,adaptive_gate,WAPE,9,-0.8005522084482971,-3.158999381179424,1.645037918516784,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.25,uncertainty_gate,WAPE,9,8.612909190270692,-0.18751955450053714,18.175951395290305,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.5,MAPE,WAPE,9,1.4237058704588765,-0.06413699069574899,3.132057586992059,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.5,adaptive_fallback,WAPE,9,-1.0774243238515921,-2.1725570872471383,0.017813772691158837,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.5,adaptive_gate,WAPE,9,-1.0928615721150852,-2.3825151327077823,0.13709337242315542,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.5,uncertainty_gate,WAPE,9,1.7954487592258148,-2.650452697194346,7.73484141057751,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.75,MAPE,WAPE,9,1.2586125603208835,-0.24764783079602173,2.643044243984319,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.75,adaptive_fallback,WAPE,9,-1.2835991472175605,-2.2592123554821466,-0.3155704874171171,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.75,adaptive_gate,WAPE,9,-1.5983583296164707,-2.64647526345248,-0.6724656668499255,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.75,uncertainty_gate,WAPE,9,-1.532191225488753,-2.5489565322223915,-0.647272281770942,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.9,MAPE,WAPE,9,0.6178219637467063,-0.04042676144897623,1.5101056574654876,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.9,adaptive_fallback,WAPE,9,-0.47531038181374197,-1.560780870813605,0.6148309936167022,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.9,adaptive_gate,WAPE,9,-0.7079456541606088,-1.5921538671183908,0.23181658921309947,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,120,0.9,uncertainty_gate,WAPE,9,-0.7079456541606088,-1.5712674741872856,0.1850079157832569,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.25,MAPE,WAPE,9,3.21766703779672,0.021107769545647057,6.917239040444426,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.25,adaptive_fallback,WAPE,9,-3.7176004388189443,-7.552775014347336,-0.909065449150976,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.25,adaptive_gate,WAPE,9,-3.39453851267429,-7.216341241780554,0.6743250946232847,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.25,uncertainty_gate,WAPE,9,5.457062947464342,-1.8328860742095618,14.083761348587949,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.5,MAPE,WAPE,9,2.5398065429125793,-0.6547421716823794,6.126096023642008,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.5,adaptive_fallback,WAPE,9,-2.10855178405095,-4.033375975127166,-0.21401779631124115,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.5,adaptive_gate,WAPE,9,-1.528590146655764,-3.5885427182155842,0.45254835105388114,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.5,uncertainty_gate,WAPE,9,1.7333375127185553,-3.3475796567691596,7.99898356491174,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.75,MAPE,WAPE,9,0.286131959511728,-1.0197958956074067,1.7331035535391826,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.75,adaptive_fallback,WAPE,9,-1.7204180106202829,-3.0102905467869268,-0.6703156920048711,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.75,adaptive_gate,WAPE,9,-1.980840545359788,-3.214455313839958,-0.9177080471698502,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.75,uncertainty_gate,WAPE,9,-1.9173352117504063,-3.0856931367458658,-0.8553300134992782,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.9,MAPE,WAPE,9,1.2175038842067485,0.49573665703068603,1.95659913680505,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.9,adaptive_fallback,WAPE,9,-0.36358658515979114,-1.0010059914333278,0.316003379246599,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.9,adaptive_gate,WAPE,9,-0.5378284831854142,-1.1767301591145463,0.06313730183464711,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+CO,180,0.9,uncertainty_gate,WAPE,9,-0.5378284831854142,-1.1673691110927518,0.04253342342598055,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.25,MAPE,WAPE,15,2.0799567463124826,0.9055963555089916,3.498605445941039,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.25,adaptive_fallback,WAPE,15,-3.1317878216534036,-4.785864932840056,-1.7805767342247343,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.25,adaptive_gate,WAPE,15,-2.650626638522097,-4.022242139470352,-1.5316865595097133,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.25,uncertainty_gate,WAPE,15,-5.12135954447441,-7.5873956560470805,-3.0802741662646427,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.5,MAPE,WAPE,15,0.7570519408576006,0.014502248582374736,1.5019747654544464,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.5,adaptive_fallback,WAPE,15,-2.541589153810871,-3.6462774106260585,-1.5927800861615016,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.5,adaptive_gate,WAPE,15,-1.926560879941144,-2.8472248138984044,-1.0944031703964219,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.5,uncertainty_gate,WAPE,15,-3.832212154848406,-5.3490874495889535,-2.4827632374906425,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.75,MAPE,WAPE,15,0.06937148588800195,-0.2420384393701376,0.3926087014248265,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.75,adaptive_fallback,WAPE,15,-2.21287524853867,-3.0519877753496987,-1.3606675091738278,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.75,adaptive_gate,WAPE,15,-1.6426385253592093,-2.337995978988818,-0.9588211994744474,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.75,uncertainty_gate,WAPE,15,-2.5339797052534867,-3.59346426488696,-1.4795094942908364,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.9,MAPE,WAPE,15,-0.22161441343500002,-0.5169740796045552,0.004473173889333822,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.9,adaptive_fallback,WAPE,15,-1.3424713273683369,-1.9216875233597295,-0.8152638580227313,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.9,adaptive_gate,WAPE,15,-0.807650290611109,-1.2050068815190136,-0.4855134076601638,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,60,0.9,uncertainty_gate,WAPE,15,-1.2992139402355287,-1.8826084866829895,-0.7576647272783182,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.25,MAPE,WAPE,15,3.2044283572330614,1.7166149749671522,4.706985353157332,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.25,adaptive_fallback,WAPE,15,-2.6811446313414278,-3.5391959390199155,-1.8310375977651545,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.25,adaptive_gate,WAPE,15,-2.1867662424852465,-3.0197011442782604,-1.3255413808507281,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.25,uncertainty_gate,WAPE,15,-5.070001330541339,-7.05034355465372,-3.3177566660446822,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.5,MAPE,WAPE,15,0.9747844215002058,0.2929774662149116,1.6891007976561623,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.5,adaptive_fallback,WAPE,15,-2.60055491040829,-3.9167820549325714,-1.4417854414921951,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.5,adaptive_gate,WAPE,15,-2.0851904987896503,-3.239581412458686,-1.119215406882561,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.5,uncertainty_gate,WAPE,15,-4.321144873216194,-6.017426063940095,-2.808321224387329,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.75,MAPE,WAPE,15,0.4037876801653689,0.04427668254349939,0.7739265637095994,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.75,adaptive_fallback,WAPE,15,-2.049951499137678,-3.133952966385387,-1.061122965765734,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.75,adaptive_gate,WAPE,15,-1.4878815787603628,-2.4336311437181015,-0.640887278223689,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.75,uncertainty_gate,WAPE,15,-2.457027853669101,-3.746369354389883,-1.2872723467308278,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.9,MAPE,WAPE,15,-0.08689300457847586,-0.4132772232467872,0.20323737627285968,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.9,adaptive_fallback,WAPE,15,-1.3899226257448758,-2.217866430659757,-0.6812586523643939,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.9,adaptive_gate,WAPE,15,-0.8318533079318581,-1.3413766426769995,-0.3706933280704435,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,120,0.9,uncertainty_gate,WAPE,15,-1.3563113554855846,-2.077343811884885,-0.6789242049330629,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.25,MAPE,WAPE,15,3.073023080353416,1.5919705180944017,4.567293149155809,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.25,adaptive_fallback,WAPE,15,-2.211046064057002,-3.059509554824486,-1.3779792559378805,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.25,adaptive_gate,WAPE,15,-1.866834890828734,-2.871646465344848,-0.9246514984825642,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.25,uncertainty_gate,WAPE,15,-4.330976142505747,-6.627837125011287,-2.3875403087722944,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.5,MAPE,WAPE,15,1.2803082752469677,0.7619844887607999,1.8128526126419515,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.5,adaptive_fallback,WAPE,15,-2.5085339319791933,-3.8817828559073386,-1.2781801575549783,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.5,adaptive_gate,WAPE,15,-2.0293194030513257,-3.1429265690021335,-1.0423681172766313,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.5,uncertainty_gate,WAPE,15,-4.031014860207509,-5.679752013998905,-2.5432346144024263,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.75,MAPE,WAPE,15,0.4145600293699069,0.04796591514866112,0.7866868069786317,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.75,adaptive_fallback,WAPE,15,-2.1256351632898625,-3.446992331751065,-0.9491467030528299,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.75,adaptive_gate,WAPE,15,-1.519590963774578,-2.586206814206798,-0.5693899285374787,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.75,uncertainty_gate,WAPE,15,-2.5390115480400106,-3.9860493501069416,-1.2529726547091877,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.9,MAPE,WAPE,15,0.008472154607176919,-0.2512291479731425,0.2730979068985913,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.9,adaptive_fallback,WAPE,15,-1.2683507474896794,-2.076466248990382,-0.45438261980937766,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.9,adaptive_gate,WAPE,15,-0.902673997561795,-1.572660625330461,-0.3195020111641968,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO,180,0.9,uncertainty_gate,WAPE,15,-1.3150363986483649,-2.142972380621368,-0.5944555797081832,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.25,MAPE,WAPE,23,1.3973355244278056,-0.06788657431091487,4.038819959687559,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.25,adaptive_fallback,WAPE,23,-3.5492812579858524,-8.921842892352732,-0.6375241275560224,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.25,adaptive_gate,WAPE,23,-1.875118681738275,-3.950700220598001,-0.6381019771628246,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.25,uncertainty_gate,WAPE,23,-4.640384027367092,-10.840042654477486,-0.9329173406389243,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.5,MAPE,WAPE,23,-0.1571058270776005,-1.0164627856804276,0.42744183447398665,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.5,adaptive_fallback,WAPE,23,-2.652695077067403,-6.536106174299928,-0.5338340517466637,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.5,adaptive_gate,WAPE,23,-1.2834453757126099,-2.6134017210048914,-0.4655609558253231,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.5,uncertainty_gate,WAPE,23,-3.0345721523275544,-7.266414443472667,-0.5283454750455505,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.75,MAPE,WAPE,23,0.40298457953777617,-0.20505932222170323,1.4488159469799082,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.75,adaptive_fallback,WAPE,23,-1.4138995436768806,-3.215992744103281,-0.3999408822618627,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.75,adaptive_gate,WAPE,23,-0.4357419168991113,-0.7861412516580584,-0.038186204766522264,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.75,uncertainty_gate,WAPE,23,-1.6657893259244185,-4.066321515388817,-0.29494283684941425,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.9,MAPE,WAPE,23,0.2719532849808817,-0.007794584951797907,0.768656638147996,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.9,adaptive_fallback,WAPE,23,-1.5035482895836376,-4.118114250503718,-0.10479261573848363,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.9,adaptive_gate,WAPE,23,-0.05734063316609577,-0.3539554233058869,0.3632782962103606,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,60,0.9,uncertainty_gate,WAPE,23,-1.5274356436649479,-4.233706808674241,-0.0816299548155718,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.25,MAPE,WAPE,23,1.8429359765168771,0.14063303060797336,4.77582001955033,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.25,adaptive_fallback,WAPE,23,-5.347642752371863,-15.156605420320442,-0.1864434101397861,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.25,adaptive_gate,WAPE,23,-2.78739516357593,-7.389828478722666,-0.23411165030553077,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.25,uncertainty_gate,WAPE,23,-6.556314115492077,-16.80322495926849,-0.5010304366584223,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.5,MAPE,WAPE,23,-0.5407273934625827,-2.485535357588739,0.707581223662777,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.5,adaptive_fallback,WAPE,23,-3.6027290787863064,-9.493586498461779,-0.48769964666322324,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.5,adaptive_gate,WAPE,23,-1.532772935656494,-3.320507718950894,-0.4910231749612102,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.5,uncertainty_gate,WAPE,23,-4.546153758353753,-11.693340209891021,-0.5181543041979269,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.75,MAPE,WAPE,23,1.3675413073712286,-0.09779718065270268,4.16451509850002,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.75,adaptive_fallback,WAPE,23,-1.5601675244616964,-3.755101407024392,-0.339906263515182,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.75,adaptive_gate,WAPE,23,-0.2602961915794157,-0.8093673186326522,0.4442593928323257,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.75,uncertainty_gate,WAPE,23,-1.9602989627019938,-4.944887228560459,-0.23386777537525683,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.9,MAPE,WAPE,23,0.18525808420765258,-0.123860163751071,0.58594714167193,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.9,adaptive_fallback,WAPE,23,-1.8582519766178596,-5.363740464621781,0.05105657524973786,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.9,adaptive_gate,WAPE,23,0.029497145223241924,-0.46146422649408303,0.6836389291975599,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,120,0.9,uncertainty_gate,WAPE,23,-2.0196063244591103,-5.7719893431839635,-0.018185147938990554,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.25,MAPE,WAPE,23,2.8812839542057556,0.3353118027623135,7.277876238386344,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.25,adaptive_fallback,WAPE,23,-6.117528479759505,-16.72693679826074,-0.5171837824903722,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.25,adaptive_gate,WAPE,23,-3.0531159179557092,-7.852474931947107,-0.39524473779055386,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.25,uncertainty_gate,WAPE,23,-6.612825506884471,-17.615716612324086,-0.36156670747651704,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.5,MAPE,WAPE,23,0.09094601507188793,-0.4481983489990843,0.6364267641782286,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.5,adaptive_fallback,WAPE,23,-3.1103992429926546,-8.087503489261401,-0.47622183264339124,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.5,adaptive_gate,WAPE,23,-0.9401137777550872,-1.5213107983686247,-0.4416969942912319,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.5,uncertainty_gate,WAPE,23,-3.7637139533781583,-9.221828933106444,-0.5022024026075017,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.75,MAPE,WAPE,23,1.3943056503469484,-0.25349394386454266,4.508606778648791,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.75,adaptive_fallback,WAPE,23,-1.768515690091368,-3.7251133490917647,-0.5530239147013472,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.75,adaptive_gate,WAPE,23,-0.51654107783131,-1.404684615752364,0.6421109498653712,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.75,uncertainty_gate,WAPE,23,-1.904622788480445,-4.3751110273955645,-0.42729828901554634,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.9,MAPE,WAPE,23,0.46091332585311706,-0.07308120331594811,1.3371030845486793,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.9,adaptive_fallback,WAPE,23,-1.4830085094973329,-3.9942150563419694,-0.08143608338526008,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.9,adaptive_gate,WAPE,23,0.7000432572804681,-0.5944672563777581,3.0096903413161415,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NO2,180,0.9,uncertainty_gate,WAPE,23,-1.655333234793247,-4.400981955273104,-0.13363282819116165,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.25,MAPE,WAPE,6,1.3068413969125756,0.4699448936539843,2.517066312674985,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.25,adaptive_fallback,WAPE,6,-2.6732375217060906,-4.163393727168736,-1.3568199556042673,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.25,adaptive_gate,WAPE,6,-2.214941610634286,-3.6302758967473485,-0.9528620434172375,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.25,uncertainty_gate,WAPE,6,-5.291192236728011,-7.521208925929175,-3.7637676739268566,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.5,MAPE,WAPE,6,1.330704954488885,0.3655613747399615,2.3595116342861977,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.5,adaptive_fallback,WAPE,6,-2.564851640459897,-3.9945794617713415,-1.3435017294131137,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.5,adaptive_gate,WAPE,6,-1.8660867199196023,-3.1512375830060204,-0.7654850941119341,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.5,uncertainty_gate,WAPE,6,-4.3008681634866415,-6.184106773514188,-2.992705772775924,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.75,MAPE,WAPE,6,0.3984217838057312,-0.18486090144816472,0.916471682335065,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.75,adaptive_fallback,WAPE,6,-2.199969249963656,-3.068739105443356,-1.32202607319091,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.75,adaptive_gate,WAPE,6,-1.4369525821767344,-2.370546965904888,-0.6013934995003289,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.75,uncertainty_gate,WAPE,6,-2.6205605110055825,-3.8448537982248845,-1.4901688810959588,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.9,MAPE,WAPE,6,-0.08798302163401983,-0.20732027538718598,0.04429344199419131,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.9,adaptive_fallback,WAPE,6,-1.3000920415558757,-1.7364005359994175,-0.7711103332029624,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.9,adaptive_gate,WAPE,6,-0.8384677054244727,-1.1496871379602818,-0.49888323156391906,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,60,0.9,uncertainty_gate,WAPE,6,-1.0779487343124166,-1.362391111767338,-0.7741384316699298,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.25,MAPE,WAPE,6,0.9949370076480308,-0.008852959645557382,2.1614007527949046,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.25,adaptive_fallback,WAPE,6,-2.1858359150541027,-3.427595759882138,-1.1672318614610366,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.25,adaptive_gate,WAPE,6,-1.7385337874638076,-3.051454476068013,-0.6841601963010543,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.25,uncertainty_gate,WAPE,6,-5.115845750839094,-6.575011927805863,-3.843940034522601,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.5,MAPE,WAPE,6,1.6582271138677704,0.7548820412426522,2.705393223350859,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.5,adaptive_fallback,WAPE,6,-2.452464187801985,-3.467107881048925,-1.514858900617701,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.5,adaptive_gate,WAPE,6,-1.805550989205442,-2.8603536648615653,-0.9184809463382447,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.5,uncertainty_gate,WAPE,6,-4.583509144967097,-6.11824946855706,-3.7134510241112544,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.75,MAPE,WAPE,6,0.5920975226665962,-0.1844570154764301,1.3190944666908109,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.75,adaptive_fallback,WAPE,6,-2.3801935758772097,-3.534449369594567,-1.1973712891218757,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.75,adaptive_gate,WAPE,6,-1.6430916929598303,-2.874390958368091,-0.5916335244975902,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.75,uncertainty_gate,WAPE,6,-3.2707680075950094,-5.002631321580833,-1.695638379023606,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.9,MAPE,WAPE,6,-0.18871965923531256,-0.39497332273868047,0.0077920607600664065,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.9,adaptive_fallback,WAPE,6,-1.3055700267255983,-2.0018198529363986,-0.5351901681329757,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.9,adaptive_gate,WAPE,6,-0.9971924463157537,-1.6030898126664888,-0.37770332222044534,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,120,0.9,uncertainty_gate,WAPE,6,-1.5865121210634456,-2.2791545489929375,-0.8348976439179615,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.25,MAPE,WAPE,6,1.6792521331126393,0.2528733010684327,3.2953167150641494,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.25,adaptive_fallback,WAPE,6,-2.650360570661966,-3.6939451920559363,-1.464872226166577,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.25,adaptive_gate,WAPE,6,-2.3034278168785085,-3.5240093586413566,-1.0529129814105898,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.25,uncertainty_gate,WAPE,6,-4.434382355965098,-5.969259135438208,-3.2135321169639557,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.5,MAPE,WAPE,6,1.311443866302982,0.32113497368837557,2.4299682909624583,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.5,adaptive_fallback,WAPE,6,-3.584364475718502,-5.54428433279007,-1.8929669998552032,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.5,adaptive_gate,WAPE,6,-2.5272147620895753,-4.159728823726399,-1.1112265974731,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.5,uncertainty_gate,WAPE,6,-5.126684108228441,-6.945635567466435,-3.6855362594113643,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.75,MAPE,WAPE,6,0.12796414305621795,-0.3749441417615082,0.5449779745375491,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.75,adaptive_fallback,WAPE,6,-3.317810184911023,-5.0529218205041255,-1.612344752714425,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.75,adaptive_gate,WAPE,6,-2.1741504241142793,-3.7983803507719833,-0.6051746419682601,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.75,uncertainty_gate,WAPE,6,-3.822790864408644,-5.7132907107523225,-2.06592488394218,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.9,MAPE,WAPE,6,-0.07739430840188118,-0.24257935657759985,0.08578719959331356,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.9,adaptive_fallback,WAPE,6,-1.812786854079176,-2.7738912134195672,-0.8715014989632368,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.9,adaptive_gate,WAPE,6,-1.1591171889739098,-2.020258966876083,-0.314326973341205,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+NOx,180,0.9,uncertainty_gate,WAPE,6,-1.6863498975806228,-2.4841325075722867,-0.7565131681046854,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.25,MAPE,WAPE,10,0.08587660950865031,0.018186715282128955,0.15494457707010728,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.25,adaptive_fallback,WAPE,10,0.0002931844007237894,-0.19319430195745496,0.16437715475160689,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.25,adaptive_gate,WAPE,10,0.007806843550166942,-0.1892062983807271,0.17500970454136142,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.25,uncertainty_gate,WAPE,10,-0.014904518427095215,-0.2325738996881267,0.1745618121750777,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.5,MAPE,WAPE,10,-0.052531591686342693,-0.11380305723151368,0.004645036157075244,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.5,adaptive_fallback,WAPE,10,-0.05988249926381732,-0.18603548558362917,0.04021124592235148,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.5,adaptive_gate,WAPE,10,-0.06470701847049613,-0.17651991526055344,0.03531329181139809,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.5,uncertainty_gate,WAPE,10,-0.07519323184100397,-0.18487864935151846,0.01691498137706084,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.75,MAPE,WAPE,10,-0.010645235393791119,-0.028362925615562477,0.003533939736332278,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.75,adaptive_fallback,WAPE,10,-0.03430944024637641,-0.0637528144688682,-0.0023655679195727017,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.75,adaptive_gate,WAPE,10,-0.03689681219119145,-0.0704233700384975,-0.004446851402876849,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.75,uncertainty_gate,WAPE,10,-0.03689681219119145,-0.06929684250648441,-0.0034649834395905793,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.9,MAPE,WAPE,10,0.034542338647529515,0.009039839417210272,0.06477779570246014,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.9,adaptive_fallback,WAPE,10,0.011529642526804352,-0.003096564326705889,0.027931016627733007,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.9,adaptive_gate,WAPE,10,0.0146096828233784,-0.0016689162246482363,0.03210517336831566,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,60,0.9,uncertainty_gate,WAPE,10,0.0146096828233784,-0.0024354082966185514,0.03262064597359496,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.25,MAPE,WAPE,10,0.09758548393966701,0.037537291589139814,0.1657513669355791,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.25,adaptive_fallback,WAPE,10,-0.06040480769580263,-0.33209920576046986,0.15447317363794727,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.25,adaptive_gate,WAPE,10,-0.08394508649230945,-0.34560209175239215,0.13076290280547603,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.25,uncertainty_gate,WAPE,10,-0.09926653784850699,-0.37462427605753124,0.11662564346674656,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.5,MAPE,WAPE,10,-0.12196181742447439,-0.22572442243444074,-0.02277957110042527,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.5,adaptive_fallback,WAPE,10,-0.1277234230128855,-0.2605189784739442,-0.012545490725511832,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.5,adaptive_gate,WAPE,10,-0.12047115236777088,-0.24993641294430816,-0.011149315056279738,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.5,uncertainty_gate,WAPE,10,-0.13259651347548143,-0.26318078803075745,-0.02164351581104169,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.75,MAPE,WAPE,10,-0.03904184363617187,-0.09310574633937181,0.007874908045327264,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.75,adaptive_fallback,WAPE,10,-0.04222438554478469,-0.12365738138680352,0.021883594253405407,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.75,adaptive_gate,WAPE,10,-0.04164870956194868,-0.10788306931049382,0.026117752124734224,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.75,uncertainty_gate,WAPE,10,-0.04164870956194868,-0.11194344067642384,0.023564531118955075,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.9,MAPE,WAPE,10,0.04193211366755045,0.01665841371104492,0.07184735872160436,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.9,adaptive_fallback,WAPE,10,-0.00846463883690778,-0.04667111623034901,0.03734587724868037,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.9,adaptive_gate,WAPE,10,0.00644303364997143,-0.02168498485092255,0.0394929539143944,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,120,0.9,uncertainty_gate,WAPE,10,0.00644303364997143,-0.021817806940068227,0.03771954902122977,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.25,MAPE,WAPE,10,0.19787316571540042,0.10142130555142485,0.30468523089556304,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.25,adaptive_fallback,WAPE,10,0.08830519844957523,-0.20667440963517897,0.3260336582360513,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.25,adaptive_gate,WAPE,10,0.021678838365314968,-0.28143892658280395,0.2637204822113791,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.25,uncertainty_gate,WAPE,10,-0.10591494524912796,-0.35522137760661415,0.12059864772529777,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.5,MAPE,WAPE,10,-0.07786994042555784,-0.17879797834639102,0.0019715475382535053,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.5,adaptive_fallback,WAPE,10,-0.12629212332096226,-0.29737270459186727,0.015599598421221942,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.5,adaptive_gate,WAPE,10,-0.09945303831069659,-0.2648234753746856,0.03316284398277862,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.5,uncertainty_gate,WAPE,10,-0.10673172042231602,-0.275104401645192,0.03531890003272498,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.75,MAPE,WAPE,10,-0.01290268177274978,-0.07518486331339026,0.051670028518720434,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.75,adaptive_fallback,WAPE,10,-0.06004034206767654,-0.167197037539374,0.03172670682999257,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.75,adaptive_gate,WAPE,10,-0.0434423982466539,-0.13240602969806986,0.035667061565301646,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.75,uncertainty_gate,WAPE,10,-0.0434423982466539,-0.1344066074124205,0.03415987690024024,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.9,MAPE,WAPE,10,0.037153202839835184,0.013266219495407388,0.06708945922799132,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.9,adaptive_fallback,WAPE,10,-0.06368552634676364,-0.12405268536370437,-0.0029325537491880875,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.9,adaptive_gate,WAPE,10,-0.03841713839916792,-0.08009757807938817,0.004851056219818182,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+O3,180,0.9,uncertainty_gate,WAPE,10,-0.03841713839916792,-0.08079386533152383,0.008291840776153015,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.25,MAPE,WAPE,13,0.2198825021757883,0.03191654071654116,0.4750168820735282,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.25,adaptive_fallback,WAPE,13,-0.5754980167206337,-0.7991414262975001,-0.36797548858412,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.25,adaptive_gate,WAPE,13,-0.5304531164800933,-0.7510264516232992,-0.32523253343177017,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.25,uncertainty_gate,WAPE,13,-0.7257819610621824,-1.0000389505972476,-0.45420834366186985,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.5,MAPE,WAPE,13,0.31730391190235213,0.05260019758567171,0.7469041300289647,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.5,adaptive_fallback,WAPE,13,-0.2896582190629611,-0.4168328116403602,-0.17923882324302962,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.5,adaptive_gate,WAPE,13,-0.26258482508314895,-0.3888458526320574,-0.14946711610445354,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.5,uncertainty_gate,WAPE,13,-0.32736384301102184,-0.43758633864886687,-0.2108882317146567,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.75,MAPE,WAPE,13,0.19123719314825188,0.01260654916468622,0.5241603021698094,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.75,adaptive_fallback,WAPE,13,-0.24480265973676735,-0.4509958060090692,-0.10088714566991205,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.75,adaptive_gate,WAPE,13,-0.21503582106622485,-0.39087042085194074,-0.09297177893017604,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.75,uncertainty_gate,WAPE,13,-0.21149194936576257,-0.3819857129623289,-0.09006445749421901,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.9,MAPE,WAPE,13,-0.01971728532093597,-0.07523920460673579,0.017009998680345688,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.9,adaptive_fallback,WAPE,13,-0.2735541962457266,-0.7046791781539281,-0.04430234666288423,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.9,adaptive_gate,WAPE,13,0.04840690125725155,-0.07029717304304989,0.25166868287390737,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,60,0.9,uncertainty_gate,WAPE,13,-0.2681386902342826,-0.697301179629699,-0.03964554295987249,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.25,MAPE,WAPE,13,0.28684110757458714,0.06298941180290389,0.576060263528928,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.25,adaptive_fallback,WAPE,13,-0.7052899094277583,-0.989506745828288,-0.42855919093660244,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.25,adaptive_gate,WAPE,13,-0.6495822574547911,-0.9463731860619632,-0.3617081966157943,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.25,uncertainty_gate,WAPE,13,-0.9041638429842914,-1.3549341014225853,-0.4523831398020802,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.5,MAPE,WAPE,13,0.4038762848005438,0.08051483741721542,0.8673605237120297,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.5,adaptive_fallback,WAPE,13,-0.4168818788272833,-0.5861329557777634,-0.25366203534418724,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.5,adaptive_gate,WAPE,13,-0.3728127633522979,-0.5386726830627625,-0.2142411723597448,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.5,uncertainty_gate,WAPE,13,-0.5145695699964687,-0.726586598531489,-0.3044469895117633,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.75,MAPE,WAPE,13,0.14015138177361078,-0.0066728661495358095,0.39678774646906495,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.75,adaptive_fallback,WAPE,13,-0.34249406621149403,-0.6455945785947198,-0.14048276687962938,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.75,adaptive_gate,WAPE,13,-0.3184556634432644,-0.6149839015791534,-0.11735078947624392,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.75,uncertainty_gate,WAPE,13,-0.3382018449542992,-0.6045604902789196,-0.14742056663874878,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.9,MAPE,WAPE,13,-0.3901607613720073,-1.2074274475946203,0.02842642047352995,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.9,adaptive_fallback,WAPE,13,-0.6551429318655578,-1.8168167554200638,-0.05819639664833129,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.9,adaptive_gate,WAPE,13,-0.2786497953318928,-0.7260520784003834,-0.04038002267407835,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,120,0.9,uncertainty_gate,WAPE,13,-0.6489212261722452,-1.8084364559925,-0.0511930720014549,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.25,MAPE,WAPE,13,0.5077532909933617,0.07936374353795651,1.2110159459088468,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.25,adaptive_fallback,WAPE,13,-0.8124713407926851,-1.148739492382056,-0.48815526577983287,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.25,adaptive_gate,WAPE,13,-0.7521930778946081,-1.0817321659169437,-0.428378839667776,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.25,uncertainty_gate,WAPE,13,-1.0810339853542046,-1.5466126269416745,-0.55151476424171,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.5,MAPE,WAPE,13,0.42289972114914504,0.08582984623880036,0.9541472893274556,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.5,adaptive_fallback,WAPE,13,-0.5964968391721962,-0.842897343573278,-0.372567167591407,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.5,adaptive_gate,WAPE,13,-0.5513944834392832,-0.80692121670001,-0.3236682590351112,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.5,uncertainty_gate,WAPE,13,-0.7727679841234756,-1.0503452150677024,-0.46072325366132516,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.75,MAPE,WAPE,13,0.12032071487153426,-0.013499763378454441,0.36315417926158045,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.75,adaptive_fallback,WAPE,13,-0.45720604551981014,-0.8956766846977136,-0.16515831247005022,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.75,adaptive_gate,WAPE,13,-0.41857530841736934,-0.8419591773559734,-0.13709296973320342,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.75,uncertainty_gate,WAPE,13,-0.4932257996101661,-0.9109202994997975,-0.21361526003233391,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.9,MAPE,WAPE,13,-0.1984081910485561,-0.6005193117208484,0.023133652883538535,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.9,adaptive_fallback,WAPE,13,-0.8434522622973226,-2.3408168627683277,-0.06977798663431901,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.9,adaptive_gate,WAPE,13,-0.4045703977615116,-1.0689680424732313,-0.0451728013088443,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM 4,180,0.9,uncertainty_gate,WAPE,13,-0.8368093581052057,-2.3224534698201937,-0.06706431397540526,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.25,MAPE,WAPE,15,0.16932149838585756,-0.04834682306690469,0.34718895335697664,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.25,adaptive_fallback,WAPE,15,-0.8300683416218295,-1.1908342787601942,-0.4865705326692755,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.25,adaptive_gate,WAPE,15,-0.6852787640084651,-0.9802945033201291,-0.40050436420211005,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.25,uncertainty_gate,WAPE,15,-1.0882323486113057,-1.5696090011923687,-0.6219699581290518,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.5,MAPE,WAPE,15,0.17475916269580352,0.08488313261656184,0.27436117664787274,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.5,adaptive_fallback,WAPE,15,-0.5607772146218306,-0.8473900422192975,-0.31190106969133224,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.5,adaptive_gate,WAPE,15,-0.4296610313306133,-0.6789324714624954,-0.22357758436548927,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.5,uncertainty_gate,WAPE,15,-0.7532602150739869,-1.1146519664450152,-0.4252396232251541,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.75,MAPE,WAPE,15,-0.17326212167215463,-0.5073711163670567,0.0029673921881972713,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.75,adaptive_fallback,WAPE,15,-0.6213819195515102,-1.3309252259244786,-0.19922317271567416,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.75,adaptive_gate,WAPE,15,-0.5622141612385749,-1.210108295418049,-0.17217854553226752,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.75,uncertainty_gate,WAPE,15,-0.6199869026339457,-1.286611585396161,-0.1956148508631876,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.9,MAPE,WAPE,15,-0.16651495307900113,-0.4962676048257763,0.005261749950071847,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.9,adaptive_fallback,WAPE,15,-0.3969411209043529,-0.9931883068916335,-0.07671391908198824,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.9,adaptive_gate,WAPE,15,-0.24391917683614042,-0.5650365111069788,-0.05345064754869947,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,60,0.9,uncertainty_gate,WAPE,15,-0.3981333985358733,-0.993019716119646,-0.07669382579226673,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.25,MAPE,WAPE,15,0.22150067453469735,0.11830179778795266,0.333029849238235,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.25,adaptive_fallback,WAPE,15,-1.2264813928600167,-1.8173138617101907,-0.7167637603106397,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.25,adaptive_gate,WAPE,15,-1.055912908210867,-1.5466733342482175,-0.5997068873744296,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.25,uncertainty_gate,WAPE,15,-1.553915064410406,-2.2954429665076272,-0.9084726695459227,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.5,MAPE,WAPE,15,0.23508946019099775,0.09205915223980435,0.44448358842641794,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.5,adaptive_fallback,WAPE,15,-0.7581410620291548,-1.1105829943382577,-0.44601659578055874,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.5,adaptive_gate,WAPE,15,-0.6129512672302275,-0.9176510209902974,-0.3431422150000851,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.5,uncertainty_gate,WAPE,15,-1.0822078270580933,-1.5336862954802772,-0.637566357165024,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.75,MAPE,WAPE,15,-0.2748816281714314,-0.7479245146561636,-0.026190022903555717,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.75,adaptive_fallback,WAPE,15,-0.8309115658250688,-1.7763901083320675,-0.2781248755191188,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.75,adaptive_gate,WAPE,15,-0.7539453990339832,-1.6274923262373777,-0.2450347429405042,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.75,uncertainty_gate,WAPE,15,-0.8500678710729813,-1.7512412872134258,-0.2865778978143134,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.9,MAPE,WAPE,15,-0.1493208503390727,-0.41217403021236004,-0.008833047376046744,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.9,adaptive_fallback,WAPE,15,-0.5153938042841109,-1.2207232464383087,-0.11575090189028535,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.9,adaptive_gate,WAPE,15,-0.366464677569266,-0.8343146722058631,-0.09069987559354391,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,120,0.9,uncertainty_gate,WAPE,15,-0.49935118246637106,-1.2191019601474156,-0.10502870483902506,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.25,MAPE,WAPE,15,0.5570599004231114,0.2527120214465242,0.9627196205339926,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.25,adaptive_fallback,WAPE,15,-1.4812434377562362,-2.074457243974026,-0.8921935672328072,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.25,adaptive_gate,WAPE,15,-1.2792317194404377,-1.8191274936564694,-0.743571226036634,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.25,uncertainty_gate,WAPE,15,-1.872695101239174,-2.688245129130806,-1.1343573538089098,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.5,MAPE,WAPE,15,0.17600970505753108,0.06668053767542173,0.3170120161151183,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.5,adaptive_fallback,WAPE,15,-0.9948116399142829,-1.4463723842593137,-0.5939324451806683,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.5,adaptive_gate,WAPE,15,-0.8069093469241021,-1.2008790831368081,-0.45874070935721095,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.5,uncertainty_gate,WAPE,15,-1.3841803646024757,-1.9492009229535563,-0.8471393940837816,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.75,MAPE,WAPE,15,-0.35229272240707066,-0.9824186109834858,-0.019127831630578775,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.75,adaptive_fallback,WAPE,15,-0.9235763503634209,-1.8760291542095096,-0.3317744150926517,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.75,adaptive_gate,WAPE,15,-0.8090115010503394,-1.6786457891353004,-0.2718578577479954,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.75,uncertainty_gate,WAPE,15,-0.9452063015269402,-1.824566776230558,-0.3525513367285945,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.9,MAPE,WAPE,15,-0.21025411889028017,-0.5125669872375483,-0.03793855096563079,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.9,adaptive_fallback,WAPE,15,-0.5886908823267295,-1.3528121426864665,-0.15406589504474696,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.9,adaptive_gate,WAPE,15,-0.4428427440548481,-0.9935535831008984,-0.119741990275057,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM1,180,0.9,uncertainty_gate,WAPE,15,-0.5702757196405873,-1.3297866609813322,-0.1381711403460183,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.25,MAPE,WAPE,21,-4.323379172919628,-13.509937637577293,0.337698502657716,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.25,adaptive_fallback,WAPE,21,-22.79777908041345,-66.66110209121726,-0.6528703091207702,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.25,adaptive_gate,WAPE,21,-12.451873225593406,-35.799909100858905,-0.581144441820751,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.25,uncertainty_gate,WAPE,21,-37.55901389713212,-111.26548131355945,-0.27870484182523636,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.5,MAPE,WAPE,21,-9.054790595164658,-27.811502742290457,0.43843648772353566,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.5,adaptive_fallback,WAPE,21,-23.523306256581243,-69.6684233845525,-0.324425213392085,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.5,adaptive_gate,WAPE,21,-15.017482813839944,-44.30825733990337,-0.2649202800991979,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.5,uncertainty_gate,WAPE,21,-28.39830160073513,-84.50081719307822,-0.053023534948837346,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.75,MAPE,WAPE,21,-6.359218926112967,-20.081053875445075,0.8698449866765338,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.75,adaptive_fallback,WAPE,21,-15.232414582842207,-45.13747500319395,-0.22561836097873222,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.75,adaptive_gate,WAPE,21,-12.48445176460635,-36.98090077269633,-0.18634302734898212,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.75,uncertainty_gate,WAPE,21,-15.282726587525243,-45.699145028973945,0.11590510133809456,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.9,MAPE,WAPE,21,-1.6381593877743796,-5.13495021702567,0.20030023892605234,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.9,adaptive_fallback,WAPE,21,-5.984254769883087,-17.40601812886081,-0.12892474933791384,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.9,adaptive_gate,WAPE,21,-4.1985395237841425,-14.020941891560618,1.05219430546329,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,60,0.9,uncertainty_gate,WAPE,21,-6.006320127554928,-17.529393340661635,-0.11702272802535331,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.25,MAPE,WAPE,21,-6.470698870614559,-19.743986032320937,0.27351294538793497,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.25,adaptive_fallback,WAPE,21,-24.19977194583041,-70.0609041112694,-1.0064015201441008,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.25,adaptive_gate,WAPE,21,-11.528870752988027,-32.195230677506,-0.9527350297126123,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.25,uncertainty_gate,WAPE,21,-40.358402854959145,-120.2828409776273,0.8410945698758081,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.5,MAPE,WAPE,21,-6.725924067721027,-20.736320992823696,0.36792850228171103,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.5,adaptive_fallback,WAPE,21,-23.449183344781634,-68.90248646307847,-0.5482009415309282,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.5,adaptive_gate,WAPE,21,-14.16588627383449,-41.18965232203549,-0.5076684032850514,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.5,uncertainty_gate,WAPE,21,-27.52713075063919,-82.12399851236938,0.41493288570037024,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.75,MAPE,WAPE,21,-7.241347571735422,-22.75702783177994,0.878561572374841,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.75,adaptive_fallback,WAPE,21,-15.90902403528817,-46.91659873878888,-0.3402158930708838,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.75,adaptive_gate,WAPE,21,-13.467426551554173,-39.70926428301373,-0.27699373360328505,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.75,uncertainty_gate,WAPE,21,-15.51509869938037,-46.44160633627042,0.2877517485882741,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.9,MAPE,WAPE,21,-4.696337420553304,-13.792403234702704,0.0018270085332741679,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.9,adaptive_fallback,WAPE,21,-6.199553629519639,-17.590778501905557,-0.1761386716614246,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.9,adaptive_gate,WAPE,21,-3.7573099665221035,-11.627187970140863,0.35617838205549535,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,120,0.9,uncertainty_gate,WAPE,21,-6.108506816979098,-17.42935401675049,-0.16356176974917774,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.25,MAPE,WAPE,21,2.9457707424339437,-0.09401485859272846,8.847440509316556,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.25,adaptive_fallback,WAPE,21,-16.882627968084982,-47.84554339006126,-1.1422347546920857,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.25,adaptive_gate,WAPE,21,-8.145829073840131,-21.65250710579692,-1.0803432050068835,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.25,uncertainty_gate,WAPE,21,-34.00304006693074,-100.40860862782863,0.26265641915049465,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.5,MAPE,WAPE,21,-4.899895441488691,-15.365129388158143,0.45536920609355536,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.5,adaptive_fallback,WAPE,21,-18.779364559921344,-54.52359932963137,-0.7013867297184894,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.5,adaptive_gate,WAPE,21,-10.118694524869536,-28.695098192817433,-0.6276154944241932,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.5,uncertainty_gate,WAPE,21,-22.018116919709055,-64.92082135410871,0.11916366557167501,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.75,MAPE,WAPE,21,-9.769773262944158,-29.84688533985377,0.41984243978804664,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.75,adaptive_fallback,WAPE,21,-14.368674419105796,-42.113794312301046,-0.3758522030562742,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.75,adaptive_gate,WAPE,21,-14.071969768424966,-41.33809097966617,-0.33283795019169177,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.75,uncertainty_gate,WAPE,21,-14.449401260299945,-42.936371343835994,-0.02373324246549586,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.9,MAPE,WAPE,21,-7.8364474889004745,-23.50274775140221,0.011732398023598833,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.9,adaptive_fallback,WAPE,21,-6.37928554409294,-17.996713527719855,-0.187010339519857,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.9,adaptive_gate,WAPE,21,-8.121788481347922,-23.860495513024873,-0.1706763667398203,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM10,180,0.9,uncertainty_gate,WAPE,21,-6.477415395213052,-18.318291927442328,-0.18925246514004573,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.25,MAPE,WAPE,21,0.7913250010960357,0.17016143555848331,1.9009706846765988,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.25,adaptive_fallback,WAPE,21,-10.376483680336802,-29.21928294952734,-0.7669348285674125,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.25,adaptive_gate,WAPE,21,-4.292528567140296,-11.2361887734094,-0.6512932843236006,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.25,uncertainty_gate,WAPE,21,-21.32119391258031,-61.369798888942576,-1.0689239433832545,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.5,MAPE,WAPE,21,-4.158349908055593,-13.180626050979047,0.5041401379012289,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.5,adaptive_fallback,WAPE,21,-11.45281478374133,-33.267977355731134,-0.4770357353076566,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.5,adaptive_gate,WAPE,21,-5.84672981880971,-16.561983108569304,-0.403904460282735,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.5,uncertainty_gate,WAPE,21,-15.991262665470876,-46.31781127227191,-0.6577927102929946,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.75,MAPE,WAPE,21,-2.945282667795524,-9.16145316531428,0.228257029417687,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.75,adaptive_fallback,WAPE,21,-7.487957958771762,-21.680810258770695,-0.3064002492190988,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.75,adaptive_gate,WAPE,21,-4.6453766571301465,-13.244122630613703,-0.26888610971845905,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.75,uncertainty_gate,WAPE,21,-7.695618382136223,-22.336623106831922,-0.28653043615729007,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.9,MAPE,WAPE,21,-0.9999611476107747,-2.844263794360222,0.019883060362844207,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.9,adaptive_fallback,WAPE,21,-2.658028603200411,-7.39034050035202,-0.13196886205273148,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.9,adaptive_gate,WAPE,21,-1.827497079715116,-5.101363224003427,-0.09234462514306026,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,60,0.9,uncertainty_gate,WAPE,21,-2.709765059544509,-7.543571275175851,-0.12314128070271084,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.25,MAPE,WAPE,21,2.658202195927456,0.0662667556967362,7.710832883604427,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.25,adaptive_fallback,WAPE,21,-7.756064067983527,-20.510617693866834,-1.1561955095094367,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.25,adaptive_gate,WAPE,21,-0.9191415426366445,-1.7940344969628854,0.30067450845845234,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.25,uncertainty_gate,WAPE,21,-20.24306816269003,-57.05456206158518,-1.5063538719312717,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.5,MAPE,WAPE,21,-3.5960560765123843,-11.713670777493833,0.6618425627508733,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.5,adaptive_fallback,WAPE,21,-13.121514048406956,-37.547123723502,-0.7397827211514094,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.5,adaptive_gate,WAPE,21,-6.592569496196207,-18.294669548126176,-0.6347839703012927,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.5,uncertainty_gate,WAPE,21,-17.063208807199025,-48.57576601449269,-1.047503259160819,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.75,MAPE,WAPE,21,-3.718786759563444,-11.4366645983327,0.2397124516107071,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.75,adaptive_fallback,WAPE,21,-7.634339471892883,-21.858128346328925,-0.4106015489806198,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.75,adaptive_gate,WAPE,21,-5.475840914671613,-15.49160544680851,-0.37448766836855407,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.75,uncertainty_gate,WAPE,21,-7.579866607046245,-21.75026211078145,-0.39441082102807795,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.9,MAPE,WAPE,21,-2.4589854544214904,-7.153172191691221,-0.003167545457789147,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.9,adaptive_fallback,WAPE,21,-2.640930968699014,-7.132750283594306,-0.20276696313056242,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.9,adaptive_gate,WAPE,21,-1.8151810046525854,-4.93520854334892,-0.15581045905436694,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,120,0.9,uncertainty_gate,WAPE,21,-2.6106774705367566,-7.11364828001273,-0.17911750967138138,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.25,MAPE,WAPE,21,2.0394713571756933,0.12434320151296227,5.662723989521984,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.25,adaptive_fallback,WAPE,21,-7.70771435466424,-19.662664986097937,-1.4746027979263199,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.25,adaptive_gate,WAPE,21,-1.2240077574835648,-2.1386514944764383,-0.02701133236460768,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.25,uncertainty_gate,WAPE,21,-20.84306339587089,-58.023120207902934,-1.9413634586906219,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.5,MAPE,WAPE,21,-3.9208006213358564,-12.689411885343048,0.6823167926699705,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.5,adaptive_fallback,WAPE,21,-11.09894117018855,-30.911381150231353,-0.995545306877292,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.5,adaptive_gate,WAPE,21,-5.114696622965989,-13.45007682660933,-0.8409602594899089,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.5,uncertainty_gate,WAPE,21,-14.969281492370252,-41.67422465507139,-1.3412827763268984,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.75,MAPE,WAPE,21,-5.844671404044545,-17.79438034568584,0.2362551724946263,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.75,adaptive_fallback,WAPE,21,-7.7591057656404985,-22.044991185580134,-0.4935991988797723,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.75,adaptive_gate,WAPE,21,-7.850782362345249,-22.4916128138518,-0.4389714223675161,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.75,uncertainty_gate,WAPE,21,-7.899005375616776,-22.587346316896742,-0.471843024888947,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.9,MAPE,WAPE,21,-4.015006905945496,-11.851246644472871,-0.026566657482633406,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.9,adaptive_fallback,WAPE,21,-2.9573784234838847,-7.926392944159951,-0.21866407507740668,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.9,adaptive_gate,WAPE,21,-3.266178859974125,-9.200092401767128,-0.1838932778055527,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap
+PM2.5,180,0.9,uncertainty_gate,WAPE,21,-3.0067974178476295,-8.132921007513225,-0.2018079341946956,equal eligible budget; accepted observations may differ; unadjusted sensor bootstrap

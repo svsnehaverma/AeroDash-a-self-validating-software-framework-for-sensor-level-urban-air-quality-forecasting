@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the exact released version of this software. The manuscript is in preparation; add its citation and the release DOI once available."
+title: "AeroDash: Sensor-level urban air quality forecasting and self-validation"
+type: software
+authors:
+  - family-names: Verma
+    given-names: Sneha
+  - family-names: Chauhan
+    given-names: Balendra V. S.
+  - family-names: Xie
+    given-names: Xiang
+  - family-names: James
+    given-names: Philip
+  - family-names: Kassem
+    given-names: Mohamad
+version: "0.9.0-review"
+keywords:
+  - air quality
+  - environmental monitoring
+  - time series forecasting
+  - uncertainty calibration
+  - software validation

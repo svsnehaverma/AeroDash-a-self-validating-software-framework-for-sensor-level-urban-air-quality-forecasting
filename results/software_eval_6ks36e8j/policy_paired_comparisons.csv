@@ -1,0 +1,379 @@
+variable,lead_minutes,policy,reference,n_sensors,delta_MAE,CI95_low,CI95_high,comparison
+CO,60.0,adaptive_fallback,ensemble,9,0.041832342809968726,-0.15077661577927917,0.26958839277801105,identical accepted targets; does not estimate effect of abstention
+CO,60.0,adaptive_fallback,persistence,9,-5.449064404971302,-7.9054626221768185,-3.11046450981664,identical accepted targets; does not estimate effect of abstention
+CO,60.0,adaptive_gate,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,60.0,adaptive_gate,persistence,9,-4.978694368643176,-7.332555420097167,-2.7835992542911328,identical accepted targets; does not estimate effect of abstention
+CO,60.0,adaptive_reweight_all,ensemble,9,-0.4951709688156083,-1.0956008215406166,0.06562694165791369,identical accepted targets; does not estimate effect of abstention
+CO,60.0,adaptive_reweight_all,persistence,9,-7.1299594120663885,-9.538137483003108,-4.825073174965914,identical accepted targets; does not estimate effect of abstention
+CO,60.0,fixed_MAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,60.0,fixed_MAPE20,persistence,9,-6.537066711188256,-8.913022487209586,-4.088862409698279,identical accepted targets; does not estimate effect of abstention
+CO,60.0,fixed_WAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,60.0,fixed_WAPE20,persistence,9,-6.194205128986056,-8.54912792735858,-3.854046436164519,identical accepted targets; does not estimate effect of abstention
+CO,60.0,publish_all,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,60.0,publish_all,persistence,9,-6.63478844325078,-9.295307024617438,-3.9129575112446604,identical accepted targets; does not estimate effect of abstention
+CO,60.0,uncertainty_gate,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,60.0,uncertainty_gate,persistence,9,-5.0511107709339536,-7.078248355030271,-2.9434183317602,identical accepted targets; does not estimate effect of abstention
+CO,120.0,adaptive_fallback,ensemble,9,0.5949435275553817,0.017070446165181063,1.1549859509500378,identical accepted targets; does not estimate effect of abstention
+CO,120.0,adaptive_fallback,persistence,9,-9.76407501751852,-13.779491486566203,-5.744663835397649,identical accepted targets; does not estimate effect of abstention
+CO,120.0,adaptive_gate,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,120.0,adaptive_gate,persistence,9,-9.652141956906094,-13.796781570557425,-5.3352879866719825,identical accepted targets; does not estimate effect of abstention
+CO,120.0,adaptive_reweight_all,ensemble,9,-0.14810951496457536,-1.0900574514238994,0.7862069602451754,identical accepted targets; does not estimate effect of abstention
+CO,120.0,adaptive_reweight_all,persistence,9,-13.467496422979856,-17.914015447484687,-8.836529990058887,identical accepted targets; does not estimate effect of abstention
+CO,120.0,fixed_MAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,120.0,fixed_MAPE20,persistence,9,-11.75792413073392,-15.414565422852741,-7.73233327156705,identical accepted targets; does not estimate effect of abstention
+CO,120.0,fixed_WAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,120.0,fixed_WAPE20,persistence,9,-11.021844964399744,-14.503710243433392,-6.999550286169732,identical accepted targets; does not estimate effect of abstention
+CO,120.0,publish_all,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,120.0,publish_all,persistence,9,-13.31938690801528,-18.33487315964532,-8.217834353527591,identical accepted targets; does not estimate effect of abstention
+CO,120.0,uncertainty_gate,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,120.0,uncertainty_gate,persistence,9,-10.031761639904468,-14.4998702084695,-5.472493683935288,identical accepted targets; does not estimate effect of abstention
+CO,180.0,adaptive_fallback,ensemble,9,0.3906574827678338,-0.1788126555783913,0.9343721557066463,identical accepted targets; does not estimate effect of abstention
+CO,180.0,adaptive_fallback,persistence,9,-13.769086121469286,-19.694911494802064,-8.156705703756867,identical accepted targets; does not estimate effect of abstention
+CO,180.0,adaptive_gate,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,180.0,adaptive_gate,persistence,9,-13.431131019571984,-19.194860442749828,-7.7638665167059076,identical accepted targets; does not estimate effect of abstention
+CO,180.0,adaptive_reweight_all,ensemble,9,-0.09167119904815196,-0.6734138195368762,0.4339847485478859,identical accepted targets; does not estimate effect of abstention
+CO,180.0,adaptive_reweight_all,persistence,9,-19.15689401596514,-25.848962399099374,-12.430197453856868,identical accepted targets; does not estimate effect of abstention
+CO,180.0,fixed_MAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,180.0,fixed_MAPE20,persistence,9,-15.456735340728695,-21.17501682568753,-9.49079338944254,identical accepted targets; does not estimate effect of abstention
+CO,180.0,fixed_WAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,180.0,fixed_WAPE20,persistence,9,-14.24391684923553,-18.721600998163098,-9.28168852517112,identical accepted targets; does not estimate effect of abstention
+CO,180.0,publish_all,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,180.0,publish_all,persistence,9,-19.06522281691699,-26.0135400530504,-12.288080124066008,identical accepted targets; does not estimate effect of abstention
+CO,180.0,uncertainty_gate,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+CO,180.0,uncertainty_gate,persistence,9,-14.184393506636194,-21.37617491888973,-7.400870245335938,identical accepted targets; does not estimate effect of abstention
+NO,60.0,adaptive_fallback,ensemble,15,-0.026484793109901084,-0.06301706395776811,0.008502579298762978,identical accepted targets; does not estimate effect of abstention
+NO,60.0,adaptive_fallback,persistence,15,-1.429143180855157,-1.895653226567572,-1.0244434046106234,identical accepted targets; does not estimate effect of abstention
+NO,60.0,adaptive_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,60.0,adaptive_gate,persistence,15,-1.6026559107470788,-2.080365860024462,-1.171264632090336,identical accepted targets; does not estimate effect of abstention
+NO,60.0,adaptive_reweight_all,ensemble,15,-0.07079974802573563,-0.1514435237069974,-0.013587798382536416,identical accepted targets; does not estimate effect of abstention
+NO,60.0,adaptive_reweight_all,persistence,15,-1.8286532158994286,-2.231878417418979,-1.416867360588109,identical accepted targets; does not estimate effect of abstention
+NO,60.0,fixed_MAPE20,ensemble,3,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,60.0,fixed_MAPE20,persistence,3,-1.0763061133173308,-1.6192310437609185,-0.35176949706466143,identical accepted targets; does not estimate effect of abstention
+NO,60.0,fixed_WAPE20,ensemble,7,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,60.0,fixed_WAPE20,persistence,7,-1.716996462246831,-2.28729762553226,-1.2655497743249744,identical accepted targets; does not estimate effect of abstention
+NO,60.0,publish_all,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,60.0,publish_all,persistence,15,-1.757853467873693,-2.212700208301143,-1.3298235058123393,identical accepted targets; does not estimate effect of abstention
+NO,60.0,uncertainty_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,60.0,uncertainty_gate,persistence,15,-1.2353799898747608,-1.604356063995039,-0.8908072706953707,identical accepted targets; does not estimate effect of abstention
+NO,120.0,adaptive_fallback,ensemble,15,0.06910320636421231,0.017573071480168054,0.12408557608354558,identical accepted targets; does not estimate effect of abstention
+NO,120.0,adaptive_fallback,persistence,15,-2.2688854339581486,-2.985658938625042,-1.645923195426568,identical accepted targets; does not estimate effect of abstention
+NO,120.0,adaptive_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,120.0,adaptive_gate,persistence,15,-2.6699535209052567,-3.438522551769396,-2.0222403538474683,identical accepted targets; does not estimate effect of abstention
+NO,120.0,adaptive_reweight_all,ensemble,15,-0.057907399002196706,-0.19479277803920864,0.06657438215330463,identical accepted targets; does not estimate effect of abstention
+NO,120.0,adaptive_reweight_all,persistence,15,-3.01658987137939,-3.7001071178199565,-2.382385582040394,identical accepted targets; does not estimate effect of abstention
+NO,120.0,fixed_MAPE20,ensemble,3,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,120.0,fixed_MAPE20,persistence,3,-1.12079001666713,-1.5573177340678146,-0.5796797766659063,identical accepted targets; does not estimate effect of abstention
+NO,120.0,fixed_WAPE20,ensemble,3,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,120.0,fixed_WAPE20,persistence,3,-0.8570554344888515,-1.310358366044241,-0.12067285605059297,identical accepted targets; does not estimate effect of abstention
+NO,120.0,publish_all,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,120.0,publish_all,persistence,15,-2.9586824723771934,-3.7094755634862637,-2.2395964956025014,identical accepted targets; does not estimate effect of abstention
+NO,120.0,uncertainty_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,120.0,uncertainty_gate,persistence,15,-2.1438233362875536,-2.805454515998341,-1.564435331348036,identical accepted targets; does not estimate effect of abstention
+NO,180.0,adaptive_fallback,ensemble,15,0.03698000798435294,-0.06711070528192176,0.14183892308262894,identical accepted targets; does not estimate effect of abstention
+NO,180.0,adaptive_fallback,persistence,15,-3.110845248539943,-4.175196461409643,-2.2173183177938744,identical accepted targets; does not estimate effect of abstention
+NO,180.0,adaptive_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,180.0,adaptive_gate,persistence,15,-3.5286446176813757,-4.649603225672662,-2.608210428420577,identical accepted targets; does not estimate effect of abstention
+NO,180.0,adaptive_reweight_all,ensemble,15,-0.045616013215613135,-0.19709616588239512,0.08690693186209308,identical accepted targets; does not estimate effect of abstention
+NO,180.0,adaptive_reweight_all,persistence,15,-4.1997352848610925,-5.206614673117324,-3.3321262495455635,identical accepted targets; does not estimate effect of abstention
+NO,180.0,fixed_MAPE20,ensemble,3,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,180.0,fixed_MAPE20,persistence,3,-0.9232045943167964,-1.4473106327373602,-0.026834004352818575,identical accepted targets; does not estimate effect of abstention
+NO,180.0,fixed_WAPE20,ensemble,3,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,180.0,fixed_WAPE20,persistence,3,-1.009874040482465,-1.2693133391339648,-0.5068985231023815,identical accepted targets; does not estimate effect of abstention
+NO,180.0,publish_all,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,180.0,publish_all,persistence,15,-4.154119271645479,-5.112068951136551,-3.266515316724569,identical accepted targets; does not estimate effect of abstention
+NO,180.0,uncertainty_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO,180.0,uncertainty_gate,persistence,15,-2.7587416714023876,-3.6522251213222745,-1.9790647732811726,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,adaptive_fallback,ensemble,23,0.05475522618872144,-0.06089580055788198,0.20825308805467538,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,adaptive_fallback,persistence,23,-1.3554935862625583,-1.947883721523866,-0.7916845628363552,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,adaptive_gate,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,adaptive_gate,persistence,23,-1.419617436839164,-2.0268221971549085,-0.8782851243383816,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,adaptive_reweight_all,ensemble,23,-0.052425991947359536,-0.18544802527748147,0.047887557259730366,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,adaptive_reweight_all,persistence,23,-1.5311683520926618,-2.0960533295538784,-1.0241268109504886,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,fixed_MAPE20,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,fixed_MAPE20,persistence,21,-1.1347448004329486,-1.7345884009444839,-0.5640991315963424,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,fixed_WAPE20,ensemble,22,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,fixed_WAPE20,persistence,22,-1.1275615498953526,-1.7368682712919563,-0.599381542970897,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,publish_all,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,publish_all,persistence,23,-1.4787423601453025,-2.150648466205502,-0.9181872491732257,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,uncertainty_gate,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,60.0,uncertainty_gate,persistence,23,-1.3692740784310518,-1.9882173846975582,-0.8304789060772415,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,adaptive_fallback,ensemble,23,0.1603914918194235,0.00484873398597643,0.38939862372710615,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,adaptive_fallback,persistence,23,-2.7404675193971038,-4.027118280620583,-1.542197082744963,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,adaptive_gate,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,adaptive_gate,persistence,23,-2.8789428417578713,-4.212340769966309,-1.6889741262798483,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,adaptive_reweight_all,ensemble,23,-0.09388105790259531,-0.44024557577234713,0.12881303912208172,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,adaptive_reweight_all,persistence,23,-3.1193251130522857,-4.354653261486357,-1.9940262237947484,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,fixed_MAPE20,ensemble,19,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,fixed_MAPE20,persistence,19,-1.1278741364937046,-2.1467141339936258,0.05685448839713606,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,fixed_WAPE20,ensemble,22,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,fixed_WAPE20,persistence,22,-2.267410242461147,-3.54183535119368,-1.1143926046946517,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,publish_all,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,publish_all,persistence,23,-3.02544405514969,-4.319444973777528,-1.840024619370866,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,uncertainty_gate,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,120.0,uncertainty_gate,persistence,23,-2.7483740328776776,-4.021570591321922,-1.5722325961498826,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,adaptive_fallback,ensemble,23,0.1477180038432196,-0.07827374786242336,0.4430390557902664,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,adaptive_fallback,persistence,23,-4.088563942944523,-6.070851611086803,-2.2939022531017335,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,adaptive_gate,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,adaptive_gate,persistence,23,-4.333488582990797,-6.344025703840606,-2.661277770063553,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,adaptive_reweight_all,ensemble,23,-0.27039573459163907,-0.9089626558580953,0.10083050336194621,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,adaptive_reweight_all,persistence,23,-4.872704732672814,-6.873687468780508,-3.0562841715310953,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,fixed_MAPE20,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,fixed_MAPE20,persistence,15,-6.963892238042326,-16.620097864908395,-1.405726339958181,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,fixed_WAPE20,ensemble,20,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,fixed_WAPE20,persistence,20,-1.3537082694355587,-3.275528148900565,0.8300763024234128,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,publish_all,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,publish_all,persistence,23,-4.602308998081176,-6.5928465683131,-2.920532750563411,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,uncertainty_gate,ensemble,23,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NO2,180.0,uncertainty_gate,persistence,23,-4.187407469357129,-6.166771652945753,-2.4952825141717923,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,adaptive_fallback,ensemble,6,-0.0011200276611140758,-0.042946707730528055,0.03586160300286748,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,adaptive_fallback,persistence,6,-1.3401789770288286,-1.9546471646446328,-0.7257107894130241,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,adaptive_gate,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,adaptive_gate,persistence,6,-1.485368147725117,-2.124256180977848,-0.9003940796307077,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,adaptive_reweight_all,ensemble,6,0.020022288048823295,-0.021828872631560376,0.057316601870742424,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,adaptive_reweight_all,persistence,6,-1.6856280808527726,-2.277740069864767,-1.1276154365190452,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,fixed_MAPE20,ensemble,0,,,,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,fixed_MAPE20,persistence,0,,,,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,fixed_WAPE20,ensemble,5,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,fixed_WAPE20,persistence,5,-0.2942683482536806,-1.3637852757043083,0.7685675852857026,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,publish_all,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,publish_all,persistence,6,-1.7056503689015956,-2.2851713936625497,-1.1261293441406417,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,uncertainty_gate,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,60.0,uncertainty_gate,persistence,6,-1.1855374404649073,-1.7873240004945323,-0.6719152207045921,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,adaptive_fallback,ensemble,6,0.08819565743558089,0.010418546242922485,0.16284552447069478,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,adaptive_fallback,persistence,6,-2.7139430645553695,-3.790250028867328,-1.7600813865964398,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,adaptive_gate,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,adaptive_gate,persistence,6,-3.1079820620832415,-4.115262728157044,-2.1402133141550723,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,adaptive_reweight_all,ensemble,6,0.0908902558202147,-0.02637934624570004,0.17982761456119248,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,adaptive_reweight_all,persistence,6,-3.2495487027914876,-4.359689403430616,-2.1730054716203435,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,fixed_MAPE20,ensemble,0,,,,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,fixed_MAPE20,persistence,0,,,,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,fixed_WAPE20,ensemble,3,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,fixed_WAPE20,persistence,3,-2.618639694950127,-5.024360486989599,1.7794046964109436,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,publish_all,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,publish_all,persistence,6,-3.3404389586117014,-4.502393731164607,-2.274336346139321,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,uncertainty_gate,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,120.0,uncertainty_gate,persistence,6,-2.668496080086667,-3.677296626737302,-1.784261787973223,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,adaptive_fallback,ensemble,6,-0.17823723499934996,-0.35706788408751056,-0.006917825404660682,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,adaptive_fallback,persistence,6,-3.8637767434924783,-5.190641571902371,-2.5841165697103903,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,adaptive_gate,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,adaptive_gate,persistence,6,-3.832246373485058,-4.872427585189219,-2.7471145161474646,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,adaptive_reweight_all,ensemble,6,-0.14186389365780627,-0.332460143158183,0.021573692301265563,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,adaptive_reweight_all,persistence,6,-4.516293777988882,-5.903172137097056,-3.1992343522407674,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,fixed_MAPE20,ensemble,0,,,,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,fixed_MAPE20,persistence,0,,,,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,fixed_WAPE20,ensemble,1,0.0,,,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,fixed_WAPE20,persistence,1,-2.607880095687488,,,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,publish_all,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,publish_all,persistence,6,-4.374429884331076,-5.822366468912161,-3.064974558802312,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,uncertainty_gate,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+NOx,180.0,uncertainty_gate,persistence,6,-3.339393232385022,-4.497504183191107,-2.1813470002976363,identical accepted targets; does not estimate effect of abstention
+O3,60.0,adaptive_fallback,ensemble,10,-0.014996292999256089,-0.035267222891506085,-0.00024906498265866376,identical accepted targets; does not estimate effect of abstention
+O3,60.0,adaptive_fallback,persistence,10,-0.07854827828234187,-0.1250882515126591,-0.03970264279430343,identical accepted targets; does not estimate effect of abstention
+O3,60.0,adaptive_gate,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,60.0,adaptive_gate,persistence,10,-0.05801429246421985,-0.09503760957197353,-0.032691405895156074,identical accepted targets; does not estimate effect of abstention
+O3,60.0,adaptive_reweight_all,ensemble,10,-0.008785212796029196,-0.02387271597249064,0.0029066437839336957,identical accepted targets; does not estimate effect of abstention
+O3,60.0,adaptive_reweight_all,persistence,10,-0.05355231408229368,-0.07777977974407502,-0.03325486682305505,identical accepted targets; does not estimate effect of abstention
+O3,60.0,fixed_MAPE20,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,60.0,fixed_MAPE20,persistence,10,-0.0626551183435837,-0.12414448918046939,-0.021236396262761446,identical accepted targets; does not estimate effect of abstention
+O3,60.0,fixed_WAPE20,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,60.0,fixed_WAPE20,persistence,10,-0.04601023920309437,-0.0862404900259396,-0.014854836388068216,identical accepted targets; does not estimate effect of abstention
+O3,60.0,publish_all,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,60.0,publish_all,persistence,10,-0.04476710128626449,-0.0719232344619019,-0.02231399909869595,identical accepted targets; does not estimate effect of abstention
+O3,60.0,uncertainty_gate,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,60.0,uncertainty_gate,persistence,10,-0.06396891204764169,-0.10357705766426029,-0.03479632184624462,identical accepted targets; does not estimate effect of abstention
+O3,120.0,adaptive_fallback,ensemble,10,-0.02380997678501553,-0.03559757063968802,-0.012306526673155313,identical accepted targets; does not estimate effect of abstention
+O3,120.0,adaptive_fallback,persistence,10,-0.0991028895711316,-0.17712850688222223,-0.033057607627135034,identical accepted targets; does not estimate effect of abstention
+O3,120.0,adaptive_gate,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,120.0,adaptive_gate,persistence,10,-0.07934910497376717,-0.14764554958153175,-0.02329099646526436,identical accepted targets; does not estimate effect of abstention
+O3,120.0,adaptive_reweight_all,ensemble,10,-0.010355901508612342,-0.023099598010490777,0.0022577939706387106,identical accepted targets; does not estimate effect of abstention
+O3,120.0,adaptive_reweight_all,persistence,10,-0.10002241952626412,-0.152033957804685,-0.05521692091366636,identical accepted targets; does not estimate effect of abstention
+O3,120.0,fixed_MAPE20,ensemble,8,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,120.0,fixed_MAPE20,persistence,8,-0.04717051806578906,-0.14520986208278852,0.025870072076976364,identical accepted targets; does not estimate effect of abstention
+O3,120.0,fixed_WAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,120.0,fixed_WAPE20,persistence,9,-0.07455465739133706,-0.14058356584658857,-0.025766247002691513,identical accepted targets; does not estimate effect of abstention
+O3,120.0,publish_all,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,120.0,publish_all,persistence,10,-0.08966651801765177,-0.1439200914980115,-0.04514605195465367,identical accepted targets; does not estimate effect of abstention
+O3,120.0,uncertainty_gate,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,120.0,uncertainty_gate,persistence,10,-0.08854500331117117,-0.15369186773627072,-0.03524166119557431,identical accepted targets; does not estimate effect of abstention
+O3,180.0,adaptive_fallback,ensemble,10,-0.033841738761221055,-0.06728085318509454,-0.00639603067379795,identical accepted targets; does not estimate effect of abstention
+O3,180.0,adaptive_fallback,persistence,10,-0.16823785436657576,-0.25639539609401063,-0.09050238263825724,identical accepted targets; does not estimate effect of abstention
+O3,180.0,adaptive_gate,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,180.0,adaptive_gate,persistence,10,-0.10885289438665904,-0.21700715049401495,-0.015342923532705667,identical accepted targets; does not estimate effect of abstention
+O3,180.0,adaptive_reweight_all,ensemble,10,-0.027090232461940467,-0.056810662408471706,-0.001517883778715891,identical accepted targets; does not estimate effect of abstention
+O3,180.0,adaptive_reweight_all,persistence,10,-0.1556554178997925,-0.24843462536553462,-0.07852197430896599,identical accepted targets; does not estimate effect of abstention
+O3,180.0,fixed_MAPE20,ensemble,8,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,180.0,fixed_MAPE20,persistence,8,-0.1679041294614158,-0.398992553555414,0.03222912780088931,identical accepted targets; does not estimate effect of abstention
+O3,180.0,fixed_WAPE20,ensemble,8,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,180.0,fixed_WAPE20,persistence,8,-0.14541653852048914,-0.3427397800387027,0.009959617849059134,identical accepted targets; does not estimate effect of abstention
+O3,180.0,publish_all,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,180.0,publish_all,persistence,10,-0.12856518543785206,-0.23612882145082395,-0.03250870454023361,identical accepted targets; does not estimate effect of abstention
+O3,180.0,uncertainty_gate,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+O3,180.0,uncertainty_gate,persistence,10,-0.10465305998579952,-0.21303593288771366,-0.003372920007508265,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,adaptive_fallback,ensemble,13,-0.0029856884597298165,-0.005349804524956733,-0.0008366757913132793,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,adaptive_fallback,persistence,13,-0.04242117950150534,-0.06230112392024665,-0.02239129819203657,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,adaptive_gate,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,adaptive_gate,persistence,13,-0.13398686784022865,-0.2906580298330449,-0.043427826260949765,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,adaptive_reweight_all,ensemble,13,-0.008053732046780927,-0.02102348759016905,-0.0003731318434218056,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,adaptive_reweight_all,persistence,13,-0.1571750073918652,-0.3269405695066567,-0.058593111183630954,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,fixed_MAPE20,ensemble,11,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,fixed_MAPE20,persistence,11,-0.10260575499124734,-0.1406828727467941,-0.06842378786496126,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,fixed_WAPE20,ensemble,11,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,fixed_WAPE20,persistence,11,-0.07395928346270471,-0.09971825884735804,-0.047858030792866886,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,publish_all,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,publish_all,persistence,13,-0.1491212753450843,-0.3107151885695688,-0.05636772385886732,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,uncertainty_gate,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,60.0,uncertainty_gate,persistence,13,-0.03586839865210621,-0.0537811460357374,-0.017198984431738437,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,adaptive_fallback,ensemble,13,-0.002634604732656431,-0.005241361150401551,0.00015380500896555334,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,adaptive_fallback,persistence,13,-0.0790334433673198,-0.12204957380428111,-0.03992268725818346,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,adaptive_gate,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,adaptive_gate,persistence,13,-0.2364914386513083,-0.5113276268777874,-0.07138711874168827,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,adaptive_reweight_all,ensemble,13,-0.0010458724675446382,-0.004165667685818742,0.002493624024138221,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,adaptive_reweight_all,persistence,13,-0.2627317916774239,-0.5397807730109679,-0.09362320002818834,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,fixed_MAPE20,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,fixed_MAPE20,persistence,10,-0.24162251939430837,-0.37862571772917725,-0.10917084374727246,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,fixed_WAPE20,ensemble,10,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,fixed_WAPE20,persistence,10,-0.14848146166033194,-0.23295134180943422,-0.06407794528878226,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,publish_all,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,publish_all,persistence,13,-0.2616859192098792,-0.5599256669910757,-0.08912428050628254,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,uncertainty_gate,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,120.0,uncertainty_gate,persistence,13,-0.06347093771476654,-0.1017873789993728,-0.026507213005648147,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,adaptive_fallback,ensemble,13,-0.005086602467441899,-0.008370550608039588,-0.001768051015597321,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,adaptive_fallback,persistence,13,-0.11303654297827458,-0.18003772483711267,-0.052267778252578966,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,adaptive_gate,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,adaptive_gate,persistence,13,-0.2910417885040225,-0.588011690799701,-0.10070098189495694,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,adaptive_reweight_all,ensemble,13,-0.016654130245003843,-0.03249899391063764,-0.0050766192272086305,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,adaptive_reweight_all,persistence,13,-0.33239848448375575,-0.6541096720124475,-0.1252356982911524,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,fixed_MAPE20,ensemble,8,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,fixed_MAPE20,persistence,8,-0.3932036285946432,-0.7220090356433679,-0.13062290395349604,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,fixed_WAPE20,ensemble,7,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,fixed_WAPE20,persistence,7,-0.19203788058723043,-0.32699651732068036,-0.06711193534850597,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,publish_all,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,publish_all,persistence,13,-0.3157443542387519,-0.6179219086898788,-0.1208543005785492,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,uncertainty_gate,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM 4,180.0,uncertainty_gate,persistence,13,-0.09867069357311097,-0.1713230458070479,-0.03818632871637875,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,adaptive_fallback,ensemble,15,0.0012328616631307253,-0.0006159753302927358,0.003496626740347973,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,adaptive_fallback,persistence,15,-0.032353654954757144,-0.04743212566826568,-0.019553987738178263,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,adaptive_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,adaptive_gate,persistence,15,-0.04491753817172914,-0.06630006176670299,-0.02621242485268125,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,adaptive_reweight_all,ensemble,15,0.004364096263379676,0.0016791806771218516,0.007526457256139303,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,adaptive_reweight_all,persistence,15,-0.054093321835120244,-0.07651179585062293,-0.0334754895821148,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,fixed_MAPE20,ensemble,13,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,fixed_MAPE20,persistence,13,-0.15637752208673145,-0.2293095626934304,-0.08884617113809186,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,fixed_WAPE20,ensemble,14,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,fixed_WAPE20,persistence,14,-0.0913612027014206,-0.13919604018965429,-0.04960552600584344,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,publish_all,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,publish_all,persistence,15,-0.05845741809849992,-0.08313790240640047,-0.03554231449625818,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,uncertainty_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,60.0,uncertainty_gate,persistence,15,-0.031972923202521625,-0.04771049482783962,-0.018210523825328728,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,adaptive_fallback,ensemble,15,-0.003248732602864157,-0.005963313467174874,-0.0006831937498625144,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,adaptive_fallback,persistence,15,-0.05040847133498104,-0.07084196934485777,-0.031210527085973796,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,adaptive_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,adaptive_gate,persistence,15,-0.047557887498683026,-0.09213482648355492,0.004062163577085213,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,adaptive_reweight_all,ensemble,15,-0.0067898159757786855,-0.022414771976992792,0.002439088282659208,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,adaptive_reweight_all,persistence,15,-0.07016176900660785,-0.11228623219272924,-0.025459738725711098,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,fixed_MAPE20,ensemble,12,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,fixed_MAPE20,persistence,12,-0.4858792816472383,-0.7238743372335126,-0.2730325691493415,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,fixed_WAPE20,ensemble,12,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,fixed_WAPE20,persistence,12,-0.2916296033899804,-0.4652187549169913,-0.1533594507997839,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,publish_all,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,publish_all,persistence,15,-0.06337195303082917,-0.11039616009506588,-0.004978931049160772,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,uncertainty_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,120.0,uncertainty_gate,persistence,15,-0.04667565226278999,-0.06788947077492959,-0.027651283121438604,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,adaptive_fallback,ensemble,15,-0.008761020836472259,-0.014997574825682434,-0.002663735122888605,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,adaptive_fallback,persistence,15,-0.060329260943650466,-0.08497768444406938,-0.03553204307994181,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,adaptive_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,adaptive_gate,persistence,15,-0.0923867869403949,-0.13567262632561486,-0.05178855446834248,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,adaptive_reweight_all,ensemble,15,0.002046341691139865,-0.004932201613091281,0.0104284170585096,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,adaptive_reweight_all,persistence,15,-0.1148230101521108,-0.15903290999786576,-0.07303841610118797,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,fixed_MAPE20,ensemble,6,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,fixed_MAPE20,persistence,6,-0.7898636885677535,-1.201869683629469,-0.3743701513247769,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,fixed_WAPE20,ensemble,7,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,fixed_WAPE20,persistence,7,-0.7162764036930191,-0.9468851379870967,-0.44077959886039403,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,publish_all,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,publish_all,persistence,15,-0.11686935184325066,-0.16166124134719126,-0.0723824779135519,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,uncertainty_gate,ensemble,15,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM1,180.0,uncertainty_gate,persistence,15,-0.047573787894312575,-0.07095742899527267,-0.026436784134183832,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,adaptive_fallback,ensemble,21,0.06985466133337107,-0.013818451017639849,0.22045511415424726,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,adaptive_fallback,persistence,21,-0.9923938617031529,-2.83538859689592,-0.05642218896443139,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,adaptive_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,adaptive_gate,persistence,21,-4.022920364315915,-11.683568715049065,-0.11109253830255153,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,adaptive_reweight_all,ensemble,21,-0.18149341623826198,-0.5120047275050627,0.03746257562421588,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,adaptive_reweight_all,persistence,21,-4.273941668584031,-12.316527754315016,-0.16080327901751626,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,fixed_MAPE20,ensemble,18,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,fixed_MAPE20,persistence,18,-0.21438306841122515,-0.33502660601118184,-0.12031254204460172,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,fixed_WAPE20,ensemble,18,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,fixed_WAPE20,persistence,18,-0.1511876815476212,-0.21912031509059005,-0.09185049722634277,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,publish_all,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,publish_all,persistence,21,-4.092448252345769,-11.730221168263421,-0.17446080136034023,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,uncertainty_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,60.0,uncertainty_gate,persistence,21,-1.0405381264807572,-2.9972953037384804,-0.04541650064492597,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,adaptive_fallback,ensemble,21,-0.04081312966608918,-0.11845892610256514,0.003913394146050155,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,adaptive_fallback,persistence,21,-1.0790457683004986,-3.0478546661548225,-0.07410711848637738,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,adaptive_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,adaptive_gate,persistence,21,-4.903149147826209,-14.166542920448144,-0.1472750621011512,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,adaptive_reweight_all,ensemble,21,-0.2700115667105785,-0.7131636164019577,0.04258552939637017,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,adaptive_reweight_all,persistence,21,-5.289765244984165,-15.089995206302989,-0.2246109178609074,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,fixed_MAPE20,ensemble,18,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,fixed_MAPE20,persistence,18,-0.9537343785414281,-1.5315967970018576,-0.45573061983217084,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,fixed_WAPE20,ensemble,17,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,fixed_WAPE20,persistence,17,-0.7452331358360745,-1.2045944832009412,-0.3857928587145463,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,publish_all,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,publish_all,persistence,21,-5.019753678273586,-14.315585698076525,-0.24848390701210132,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,uncertainty_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,120.0,uncertainty_gate,persistence,21,-0.9760562009776296,-2.7598421276423246,-0.0599011062249432,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,adaptive_fallback,ensemble,21,0.123733597104846,-0.004296924875902696,0.36793398581603604,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,adaptive_fallback,persistence,21,-1.33594979054887,-3.7611082766219517,-0.093966739511597,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,adaptive_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,adaptive_gate,persistence,21,-6.527359562451734,-18.702501988909003,-0.17422642794380405,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,adaptive_reweight_all,ensemble,21,-0.26709477798955455,-1.1325271541340451,0.26836356940808637,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,adaptive_reweight_all,persistence,21,-6.963933550329981,-19.570384945493252,-0.30550306410474043,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,fixed_MAPE20,ensemble,9,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,fixed_MAPE20,persistence,9,-0.24626817708823148,-0.36851048023939087,-0.1385978562926116,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,fixed_WAPE20,ensemble,8,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,fixed_WAPE20,persistence,8,0.0027045351988400357,-0.25655462699283116,0.38256398725351104,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,publish_all,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,publish_all,persistence,21,-6.696838772340426,-18.832370851033737,-0.30182229258308324,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,uncertainty_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM10,180.0,uncertainty_gate,persistence,21,-1.3719291045164137,-3.893969331378442,-0.07969734315155039,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,adaptive_fallback,ensemble,21,0.09265307589479851,-0.006935719303940102,0.28876466580261945,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,adaptive_fallback,persistence,21,-1.008024441337917,-2.9257217173517196,-0.038755730714454865,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,adaptive_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,adaptive_gate,persistence,21,-2.351716018889828,-6.8793509540238,-0.0688655606204987,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,adaptive_reweight_all,ensemble,21,-0.008983422431081004,-0.062460962462999675,0.0330194862678193,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,adaptive_reweight_all,persistence,21,-2.4104296568782337,-6.9688031101153,-0.1003976817777118,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,fixed_MAPE20,ensemble,19,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,fixed_MAPE20,persistence,19,-0.23891616207176244,-0.369722379800339,-0.13752566908306327,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,fixed_WAPE20,ensemble,19,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,fixed_WAPE20,persistence,19,-0.14937146902874865,-0.2229567142315792,-0.08860283825391857,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,publish_all,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,publish_all,persistence,21,-2.401446234447153,-6.920435146174391,-0.10302870324220288,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,uncertainty_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,60.0,uncertainty_gate,persistence,21,-1.0447634120085334,-3.062288286242134,-0.026851402245656603,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,adaptive_fallback,ensemble,21,-0.03769214618408239,-0.09547709771405229,-0.006403387184835046,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,adaptive_fallback,persistence,21,-1.0561468762223807,-3.0193721984046706,-0.06006713412392748,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,adaptive_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,adaptive_gate,persistence,21,-2.8611099127634025,-8.293188679880783,-0.08978208943543517,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,adaptive_reweight_all,ensemble,21,-0.027481598503994526,-0.114762199910515,0.03392595784973176,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,adaptive_reweight_all,persistence,21,-2.9528397234862003,-8.483713781495908,-0.15475336829590222,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,fixed_MAPE20,ensemble,18,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,fixed_MAPE20,persistence,18,-0.8450373632128412,-1.3932284201739116,-0.4486026370529608,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,fixed_WAPE20,ensemble,18,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,fixed_WAPE20,persistence,18,-0.5571590789196167,-0.8504933974795053,-0.2812561207376818,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,publish_all,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,publish_all,persistence,21,-2.9253581249822056,-8.396300766155253,-0.14662270163453053,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,uncertainty_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,120.0,uncertainty_gate,persistence,21,-0.9492525251197302,-2.7355165660700242,-0.04319227041093404,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,adaptive_fallback,ensemble,21,0.11896518693925205,-0.01821728231275442,0.38876337999387356,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,adaptive_fallback,persistence,21,-1.5463773511866834,-4.437701692354214,-0.08420963210756448,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,adaptive_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,adaptive_gate,persistence,21,-3.782378618879296,-10.963195553870534,-0.1204670033144586,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,adaptive_reweight_all,ensemble,21,-0.10448153722544977,-0.3411271714799785,0.03158481616507594,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,adaptive_reweight_all,persistence,21,-3.966734739394502,-11.412765239344264,-0.20295466475679777,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,fixed_MAPE20,ensemble,7,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,fixed_MAPE20,persistence,7,-0.33821255283386964,-0.5462895161147315,-0.13528662868631325,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,fixed_WAPE20,ensemble,7,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,fixed_WAPE20,persistence,7,-0.3040805354471212,-0.45692889365802686,-0.1546907192970271,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,publish_all,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,publish_all,persistence,21,-3.862253202169052,-11.058590615316243,-0.19184594815410289,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,uncertainty_gate,ensemble,21,0.0,0.0,0.0,identical accepted targets; does not estimate effect of abstention
+PM2.5,180.0,uncertainty_gate,persistence,21,-1.521289535242222,-4.427680028555755,-0.049685950255306,identical accepted targets; does not estimate effect of abstention

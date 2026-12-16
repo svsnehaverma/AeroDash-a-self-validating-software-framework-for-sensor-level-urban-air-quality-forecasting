@@ -1,0 +1,17 @@
+{
+  "PM1": "ug/m3",
+  "PM2.5": "ug/m3",
+  "PM10": "ug/m3",
+  "CO": "ug/m3",
+  "PM 4": "ug/m3",
+  "NO": "ug/m3",
+  "NOx": "ppb",
+  "NO2": "ug/m3",
+  "O3": "ppb",
+  "Temperature": "celsius",
+  "Humidity": "%",
+  "Wind Speed": "m/s",
+  "Wind Direction": "bearing",
+  "Rainfall": "mm",
+  "Solar Radiation": "w/m2"
+}

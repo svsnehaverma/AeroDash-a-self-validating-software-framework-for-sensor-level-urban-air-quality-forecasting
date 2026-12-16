@@ -1,0 +1,5 @@
+# Recorded versions in the original software evaluation metadata.
+numpy==2.0.2
+pandas==2.3.3
+# The original matplotlib version was not recorded.
+matplotlib>=3.7,<4

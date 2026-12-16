@@ -1,0 +1,185 @@
+variable,month,path,status
+Temperature,2025-01,data/archive/Temperature/2025-01.zip,present
+Temperature,2025-02,data/archive/Temperature/2025-02.zip,present
+Temperature,2025-03,data/archive/Temperature/2025-03.zip,present
+Temperature,2025-04,data/archive/Temperature/2025-04.zip,present
+Temperature,2025-05,data/archive/Temperature/2025-05.zip,present
+Temperature,2025-06,data/archive/Temperature/2025-06.zip,present
+Temperature,2025-07,data/archive/Temperature/2025-07.zip,present
+Temperature,2025-08,data/archive/Temperature/2025-08.zip,present
+Temperature,2025-09,data/archive/Temperature/2025-09.zip,present
+Temperature,2025-10,data/archive/Temperature/2025-10.zip,present
+Temperature,2025-11,data/archive/Temperature/2025-11.zip,present
+Temperature,2025-12,data/archive/Temperature/2025-12.zip,present
+Temperature,2026-01,data/archive/Temperature/2026-01.zip,present
+Temperature,2026-02,data/archive/Temperature/2026-02.zip,present
+Temperature,2026-03,data/archive/Temperature/2026-03.zip,present
+Temperature,2026-04,data/archive/Temperature/2026-04.zip,present
+Temperature,2026-05,data/archive/Temperature/2026-05.zip,present
+Temperature,2026-06,data/archive/Temperature/2026-06.zip,present
+Temperature,2026-07,data/archive/Temperature/2026-07.zip,present
+Temperature,2026-08,data/archive/Temperature/2026-08.zip,present
+Temperature,2026-09,data/archive/Temperature/2026-09.zip,present
+Temperature,2026-10,data/archive/Temperature/2026-10.zip,present
+Temperature,2026-11,data/archive/Temperature/2026-11.zip,present
+Humidity,2025-01,data/archive/Humidity/2025-01.zip,present
+Humidity,2025-02,data/archive/Humidity/2025-02.zip,present
+Humidity,2025-03,data/archive/Humidity/2025-03.zip,present
+Humidity,2025-04,data/archive/Humidity/2025-04.zip,present
+Humidity,2025-05,data/archive/Humidity/2025-05.zip,present
+Humidity,2025-06,data/archive/Humidity/2025-06.zip,present
+Humidity,2025-07,data/archive/Humidity/2025-07.zip,present
+Humidity,2025-08,data/archive/Humidity/2025-08.zip,present
+Humidity,2025-09,data/archive/Humidity/2025-09.zip,present
+Humidity,2025-10,data/archive/Humidity/2025-10.zip,present
+Humidity,2025-11,data/archive/Humidity/2025-11.zip,present
+Humidity,2025-12,data/archive/Humidity/2025-12.zip,present
+Humidity,2026-01,data/archive/Humidity/2026-01.zip,present
+Humidity,2026-02,data/archive/Humidity/2026-02.zip,present
+Humidity,2026-03,data/archive/Humidity/2026-03.zip,present
+Humidity,2026-04,data/archive/Humidity/2026-04.zip,present
+Humidity,2026-05,data/archive/Humidity/2026-05.zip,present
+Humidity,2026-06,data/archive/Humidity/2026-06.zip,present
+Humidity,2026-07,data/archive/Humidity/2026-07.zip,present
+Humidity,2026-08,data/archive/Humidity/2026-08.zip,present
+Humidity,2026-09,data/archive/Humidity/2026-09.zip,present
+Humidity,2026-10,data/archive/Humidity/2026-10.zip,present
+Humidity,2026-11,data/archive/Humidity/2026-11.zip,present
+Relative Humidity,2025-01,,missing_optional
+Relative Humidity,2025-02,,missing_optional
+Relative Humidity,2025-03,,missing_optional
+Relative Humidity,2025-04,,missing_optional
+Relative Humidity,2025-05,,missing_optional
+Relative Humidity,2025-06,,missing_optional
+Relative Humidity,2025-07,,missing_optional
+Relative Humidity,2025-08,,missing_optional
+Relative Humidity,2025-09,,missing_optional
+Relative Humidity,2025-10,,missing_optional
+Relative Humidity,2025-11,,missing_optional
+Relative Humidity,2025-12,,missing_optional
+Relative Humidity,2026-01,,missing_optional
+Relative Humidity,2026-02,,missing_optional
+Relative Humidity,2026-03,,missing_optional
+Relative Humidity,2026-04,,missing_optional
+Relative Humidity,2026-05,,missing_optional
+Relative Humidity,2026-06,,missing_optional
+Relative Humidity,2026-07,,missing_optional
+Relative Humidity,2026-08,,missing_optional
+Relative Humidity,2026-09,,missing_optional
+Relative Humidity,2026-10,,missing_optional
+Relative Humidity,2026-11,,missing_optional
+Wind Speed,2025-01,data/archive/Wind_Speed/2025-01.zip,present
+Wind Speed,2025-02,data/archive/Wind_Speed/2025-02.zip,present
+Wind Speed,2025-03,data/archive/Wind_Speed/2025-03.zip,present
+Wind Speed,2025-04,data/archive/Wind_Speed/2025-04.zip,present
+Wind Speed,2025-05,data/archive/Wind_Speed/2025-05.zip,present
+Wind Speed,2025-06,data/archive/Wind_Speed/2025-06.zip,present
+Wind Speed,2025-07,data/archive/Wind_Speed/2025-07.zip,present
+Wind Speed,2025-08,data/archive/Wind_Speed/2025-08.zip,present
+Wind Speed,2025-09,data/archive/Wind_Speed/2025-09.zip,present
+Wind Speed,2025-10,data/archive/Wind_Speed/2025-10.zip,present
+Wind Speed,2025-11,data/archive/Wind_Speed/2025-11.zip,present
+Wind Speed,2025-12,data/archive/Wind_Speed/2025-12.zip,present
+Wind Speed,2026-01,data/archive/Wind_Speed/2026-01.zip,present
+Wind Speed,2026-02,data/archive/Wind_Speed/2026-02.zip,present
+Wind Speed,2026-03,data/archive/Wind_Speed/2026-03.zip,present
+Wind Speed,2026-04,data/archive/Wind_Speed/2026-04.zip,present
+Wind Speed,2026-05,data/archive/Wind_Speed/2026-05.zip,present
+Wind Speed,2026-06,data/archive/Wind_Speed/2026-06.zip,present
+Wind Speed,2026-07,data/archive/Wind_Speed/2026-07.zip,present
+Wind Speed,2026-08,data/archive/Wind_Speed/2026-08.zip,present
+Wind Speed,2026-09,data/archive/Wind_Speed/2026-09.zip,present
+Wind Speed,2026-10,data/archive/Wind_Speed/2026-10.zip,present
+Wind Speed,2026-11,data/archive/Wind_Speed/2026-11.zip,present
+Wind Direction,2025-01,data/archive/Wind_Direction/2025-01.zip,present
+Wind Direction,2025-02,data/archive/Wind_Direction/2025-02.zip,present
+Wind Direction,2025-03,data/archive/Wind_Direction/2025-03.zip,present
+Wind Direction,2025-04,data/archive/Wind_Direction/2025-04.zip,present
+Wind Direction,2025-05,data/archive/Wind_Direction/2025-05.zip,present
+Wind Direction,2025-06,data/archive/Wind_Direction/2025-06.zip,present
+Wind Direction,2025-07,data/archive/Wind_Direction/2025-07.zip,present
+Wind Direction,2025-08,data/archive/Wind_Direction/2025-08.zip,present
+Wind Direction,2025-09,data/archive/Wind_Direction/2025-09.zip,present
+Wind Direction,2025-10,data/archive/Wind_Direction/2025-10.zip,present
+Wind Direction,2025-11,data/archive/Wind_Direction/2025-11.zip,present
+Wind Direction,2025-12,data/archive/Wind_Direction/2025-12.zip,present
+Wind Direction,2026-01,data/archive/Wind_Direction/2026-01.zip,present
+Wind Direction,2026-02,data/archive/Wind_Direction/2026-02.zip,present
+Wind Direction,2026-03,data/archive/Wind_Direction/2026-03.zip,present
+Wind Direction,2026-04,data/archive/Wind_Direction/2026-04.zip,present
+Wind Direction,2026-05,data/archive/Wind_Direction/2026-05.zip,present
+Wind Direction,2026-06,data/archive/Wind_Direction/2026-06.zip,present
+Wind Direction,2026-07,data/archive/Wind_Direction/2026-07.zip,present
+Wind Direction,2026-08,data/archive/Wind_Direction/2026-08.zip,present
+Wind Direction,2026-09,data/archive/Wind_Direction/2026-09.zip,present
+Wind Direction,2026-10,data/archive/Wind_Direction/2026-10.zip,present
+Wind Direction,2026-11,data/archive/Wind_Direction/2026-11.zip,present
+Rainfall,2025-01,data/archive/Rainfall/2025-01.zip,present
+Rainfall,2025-02,data/archive/Rainfall/2025-02.zip,present
+Rainfall,2025-03,data/archive/Rainfall/2025-03.zip,present
+Rainfall,2025-04,data/archive/Rainfall/2025-04.zip,present
+Rainfall,2025-05,data/archive/Rainfall/2025-05.zip,present
+Rainfall,2025-06,data/archive/Rainfall/2025-06.zip,present
+Rainfall,2025-07,data/archive/Rainfall/2025-07.zip,present
+Rainfall,2025-08,data/archive/Rainfall/2025-08.zip,present
+Rainfall,2025-09,data/archive/Rainfall/2025-09.zip,present
+Rainfall,2025-10,,missing_optional
+Rainfall,2025-11,,missing_optional
+Rainfall,2025-12,,missing_optional
+Rainfall,2026-01,,missing_optional
+Rainfall,2026-02,,missing_optional
+Rainfall,2026-03,,missing_optional
+Rainfall,2026-04,,missing_optional
+Rainfall,2026-05,,missing_optional
+Rainfall,2026-06,,missing_optional
+Rainfall,2026-07,,missing_optional
+Rainfall,2026-08,,missing_optional
+Rainfall,2026-09,,missing_optional
+Rainfall,2026-10,,missing_optional
+Rainfall,2026-11,,missing_optional
+Atmospheric Pressure,2025-01,,missing_optional
+Atmospheric Pressure,2025-02,,missing_optional
+Atmospheric Pressure,2025-03,,missing_optional
+Atmospheric Pressure,2025-04,,missing_optional
+Atmospheric Pressure,2025-05,,missing_optional
+Atmospheric Pressure,2025-06,,missing_optional
+Atmospheric Pressure,2025-07,,missing_optional
+Atmospheric Pressure,2025-08,,missing_optional
+Atmospheric Pressure,2025-09,,missing_optional
+Atmospheric Pressure,2025-10,,missing_optional
+Atmospheric Pressure,2025-11,,missing_optional
+Atmospheric Pressure,2025-12,,missing_optional
+Atmospheric Pressure,2026-01,,missing_optional
+Atmospheric Pressure,2026-02,,missing_optional
+Atmospheric Pressure,2026-03,,missing_optional
+Atmospheric Pressure,2026-04,,missing_optional
+Atmospheric Pressure,2026-05,,missing_optional
+Atmospheric Pressure,2026-06,,missing_optional
+Atmospheric Pressure,2026-07,,missing_optional
+Atmospheric Pressure,2026-08,,missing_optional
+Atmospheric Pressure,2026-09,,missing_optional
+Atmospheric Pressure,2026-10,,missing_optional
+Atmospheric Pressure,2026-11,,missing_optional
+Solar Radiation,2025-01,data/archive/Solar_Radiation/2025-01.zip,present
+Solar Radiation,2025-02,data/archive/Solar_Radiation/2025-02.zip,present
+Solar Radiation,2025-03,data/archive/Solar_Radiation/2025-03.zip,present
+Solar Radiation,2025-04,data/archive/Solar_Radiation/2025-04.zip,present
+Solar Radiation,2025-05,data/archive/Solar_Radiation/2025-05.zip,present
+Solar Radiation,2025-06,data/archive/Solar_Radiation/2025-06.zip,present
+Solar Radiation,2025-07,data/archive/Solar_Radiation/2025-07.zip,present
+Solar Radiation,2025-08,data/archive/Solar_Radiation/2025-08.zip,present
+Solar Radiation,2025-09,data/archive/Solar_Radiation/2025-09.zip,present
+Solar Radiation,2025-10,,missing_optional
+Solar Radiation,2025-11,,missing_optional
+Solar Radiation,2025-12,,missing_optional
+Solar Radiation,2026-01,,missing_optional
+Solar Radiation,2026-02,,missing_optional
+Solar Radiation,2026-03,,missing_optional
+Solar Radiation,2026-04,,missing_optional
+Solar Radiation,2026-05,,missing_optional
+Solar Radiation,2026-06,,missing_optional
+Solar Radiation,2026-07,,missing_optional
+Solar Radiation,2026-08,,missing_optional
+Solar Radiation,2026-09,,missing_optional
+Solar Radiation,2026-10,,missing_optional
+Solar Radiation,2026-11,,missing_optional
