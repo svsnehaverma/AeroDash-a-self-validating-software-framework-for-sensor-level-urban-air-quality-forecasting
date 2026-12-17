@@ -1,7 +1,5 @@
 # AeroDash Research
 
-**Author-review release candidate — not yet an approved public release.**
-
 Research code accompanying the manuscript *AeroDash: a self-validating software framework for sensor-level urban air quality forecasting*. The archived experiments evaluate forecasts for PM1, PM2.5, PM10, PM 4, CO, NO, NOx, NO2 and O3, at 15-minute issue frequency. The paper emphasises exact 60-, 120- and 180-minute leads (the base experiment also runs 15 and 30 minutes).
 
 This repository is the forecasting and experimental decision-layer extension of the [original AeroDash dashboard](https://github.com/svsnehaverma/AeroDash-A-Digital-Twin-Dashboard-for-City-Level-Air-Quality-Monitoring-and-Predictions). It is not a new deployment of that dashboard. The three main experiment scripts are preserved byte-for-byte from the archived source packages; their SHA-256 values match the saved run metadata. See [provenance](results/provenance.json).
