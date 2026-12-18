@@ -6,13 +6,13 @@ This repository is the forecasting and experimental decision-layer extension of 
 
 ## Explore AeroDash in your browser
 
-[Open the interactive research demo](https://svsnehaverma.github.io/AeroDash-a-self-validating-software-framework-for-sensor-level-urban-air-quality-forecasting/) (available once GitHub Pages is enabled) · [Viewer source](docs/index.html)
+[Open the interactive research demo](https://svsnehaverma.github.io/AeroDash-a-self-validating-software-framework-for-sensor-level-urban-air-quality-forecasting/) · [Viewer source](docs/index.html)
 
 I built this explorer to make it easier to see how AeroDash behaves across different pollutants and forecast horizons, without having to run the complete research pipeline locally. You can compare forecasting models against persistence, inspect uncertainty intervals and publication policies, and explore the measured local runtime.
 
 The charts use the archived November 2026 exploratory evaluation. The fault simulator illustrates the decision logic with example scenarios; it does not execute the trained models or replay the original service. The demo does not fetch live sensor readings, generate new forecasts or report independent validation.
 
-To host the demo on GitHub Pages, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/docs**, and save.
+The demo is hosted on GitHub Pages from the `main` branch and `/docs` folder. No local installation is needed.
 
 ## Repository contents
 
