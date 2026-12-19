@@ -8,14 +8,15 @@ This repository is the forecasting and experimental decision-layer extension of 
 
 [Open the interactive research dashboard](https://svsnehaverma.github.io/AeroDash-a-self-validating-software-framework-for-sensor-level-urban-air-quality-forecasting/) · [Viewer source](docs/index.html)
 
-The browser demonstration follows the original two-layer AeroDash interface described in Figure 3 of the manuscript.
+The demonstration follows the two-layer visual interface in Figure 3 of the manuscript, now using the **November 2026 exploratory evaluation** rather than the original 2025 forecasts.
 
-- **Observation and spatial exploration:** select a sensor on the Newcastle map or in the register, inspect archived NOx concentration histories and change the displayed time window.
-- **Forecasting and self-validation:** explore the original PM1 and CO model predictions by sensor and compare the later forecasting accuracy, uncertainty calibration and publication policies across nine pollutants. The fault laboratory illustrates publishing, reweighting and withholding.
+- **Observation and spatial exploration:** select an individual sensor and pollutant, explore the training-period sensor coordinates, inspect the observed target history and view individual quarter-hour measurements.
+- **Forecasting and self-validation:** explore all nine pollutants, exact 1-, 2- and 3-hour leads, the validation-weighted ensemble, its original empirical 90% intervals and all archived candidate models. The later aggregate validation, matched publication, fault and latency results are displayed separately.
+- **Paper figures and data:** view all 27 main-result and supplementary figures (Figures 4–10 and S1–S20) and access the archived result tables. Export an individual sensor/lead series as CSV straight from the dashboard.
 
-The sensor plots use small, attributed samples of public 2025 CSV files from the [original AeroDash repository](https://github.com/svsnehaverma/AeroDash-A-Digital-Twin-Dashboard-for-City-Level-Air-Quality-Monitoring-and-Predictions). The later research charts use the November 2026 exploratory aggregate results. These are separate archived experiments, not a connected real-time pipeline. No trained models are executed in the browser, and the fault scenarios are illustrative. Independent temporal validation and integration of the revised service with the live dashboard remain incomplete.
+The browser data are derived from the user-supplied original completed forecast archive (`quarter_forecast_f_0nnqht.zip`, SHA-256 `7125be02027ee71414d02d33346d1c77c133597d7dd041ab0d84934af701043a`). The 27 compressed files represent 133 available sensor–pollutant streams across November's 2,880 quarter-hour target slots and three primary leads. Predictions and observations are rounded to three decimal places for web delivery; missing slots remain unavailable. These observations are the targets in the forecast archive, not a separately ingested raw-sensor dataset. The final validation archive (`research_final_gbzjbhs8.zip`, SHA-256 `3462b1aeccbb6870aed8e7e9d01dcd1ecad9b7e4b6895fe21cd2d914c5637dd8`) underpins the published aggregate decision-layer results. Individual final policy publication states are not reconstructed from aggregate values.
 
-The demo is hosted on GitHub Pages from the `main` branch and `/docs` folder. No local installation is needed.
+The demonstration uses historical results, not live telemetry or new model inference. Independent temporal validation and integration of the revised service with the live dashboard remain incomplete. GitHub Pages serves the interface without local installation.
 
 ## Repository contents
 
